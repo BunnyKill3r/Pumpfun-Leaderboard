@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01T03:15:32.381380+00:00",
-  "period_start": "2026-11-02",
-  "period_end": "2026-12-01",
-  "coins_tracked": 292844,
-  "confirmed_graduations": 2996,
+  "updated_at": "2026-12-02T03:39:50.011425+00:00",
+  "period_start": "2026-11-03",
+  "period_end": "2026-12-02",
+  "coins_tracked": 312501,
+  "confirmed_graduations": 3157,
   "launch_feeds_loaded": 3,
   "graduation_feeds_loaded": 3,
   "method": "Confirmed observed migrations only. Graduations outside retained feed coverage may be missing. Rates are lower bounds, not verified final graduation rates.",
   "developers": [
     {
       "developer_id": "e54f7c1435055681",
-      "rank_by_launches": 38,
+      "rank_by_launches": 43,
       "coins_tracked": 1103,
       "confirmed_graduations": 108,
       "minimum_graduation_rate": 0.097915,
@@ -19,122 +19,138 @@
     {
       "developer_id": "b2bf121b5a316442",
       "rank_by_launches": 3,
-      "coins_tracked": 3881,
-      "confirmed_graduations": 103,
-      "minimum_graduation_rate": 0.02654,
+      "coins_tracked": 3963,
+      "confirmed_graduations": 105,
+      "minimum_graduation_rate": 0.026495,
       "graduation_rank": 2
     },
     {
       "developer_id": "cc51559097e517ae",
       "rank_by_launches": 1,
-      "coins_tracked": 7018,
-      "confirmed_graduations": 99,
-      "minimum_graduation_rate": 0.014107,
+      "coins_tracked": 7547,
+      "confirmed_graduations": 103,
+      "minimum_graduation_rate": 0.013648,
       "graduation_rank": 3
     },
     {
       "developer_id": "0eddd9d8af90b281",
       "rank_by_launches": 22,
-      "coins_tracked": 1426,
+      "coins_tracked": 1511,
       "confirmed_graduations": 64,
-      "minimum_graduation_rate": 0.044881,
+      "minimum_graduation_rate": 0.042356,
       "graduation_rank": 4
     },
     {
       "developer_id": "1e8faefe40cf86ac",
-      "rank_by_launches": 89,
-      "coins_tracked": 719,
+      "rank_by_launches": 93,
+      "coins_tracked": 770,
       "confirmed_graduations": 45,
-      "minimum_graduation_rate": 0.062587,
+      "minimum_graduation_rate": 0.058442,
       "graduation_rank": 5
-    },
-    {
-      "developer_id": "a017a0caf20205de",
-      "rank_by_launches": 64,
-      "coins_tracked": 820,
-      "confirmed_graduations": 43,
-      "minimum_graduation_rate": 0.052439,
-      "graduation_rank": 6
     },
     {
       "developer_id": "7326e756129de207",
       "rank_by_launches": 2,
-      "coins_tracked": 4838,
+      "coins_tracked": 4915,
+      "confirmed_graduations": 45,
+      "minimum_graduation_rate": 0.009156,
+      "graduation_rank": 6
+    },
+    {
+      "developer_id": "a017a0caf20205de",
+      "rank_by_launches": 66,
+      "coins_tracked": 820,
       "confirmed_graduations": 43,
-      "minimum_graduation_rate": 0.008888,
+      "minimum_graduation_rate": 0.052439,
       "graduation_rank": 7
     },
     {
       "developer_id": "a554391da1d47e2d",
-      "rank_by_launches": 84,
-      "coins_tracked": 790,
+      "rank_by_launches": 86,
+      "coins_tracked": 811,
       "confirmed_graduations": 39,
-      "minimum_graduation_rate": 0.049367,
+      "minimum_graduation_rate": 0.048089,
       "graduation_rank": 8
     },
     {
-      "developer_id": "09208ea9247bc8d1",
-      "rank_by_launches": 47,
-      "coins_tracked": 1057,
-      "confirmed_graduations": 31,
-      "minimum_graduation_rate": 0.029328,
+      "developer_id": "befbdf66b81995ce",
+      "rank_by_launches": 19,
+      "coins_tracked": 1534,
+      "confirmed_graduations": 33,
+      "minimum_graduation_rate": 0.021512,
       "graduation_rank": 9
     },
     {
-      "developer_id": "befbdf66b81995ce",
-      "rank_by_launches": 25,
-      "coins_tracked": 1358,
-      "confirmed_graduations": 30,
-      "minimum_graduation_rate": 0.022091,
+      "developer_id": "09208ea9247bc8d1",
+      "rank_by_launches": 49,
+      "coins_tracked": 1057,
+      "confirmed_graduations": 31,
+      "minimum_graduation_rate": 0.029328,
       "graduation_rank": 10
     },
     {
-      "developer_id": "07e93c446f9216e1",
-      "rank_by_launches": 23,
-      "coins_tracked": 1413,
-      "confirmed_graduations": 28,
-      "minimum_graduation_rate": 0.019816,
+      "developer_id": "4ff8119a1246eed6",
+      "rank_by_launches": 55,
+      "coins_tracked": 1110,
+      "confirmed_graduations": 31,
+      "minimum_graduation_rate": 0.027928,
       "graduation_rank": 11
     },
     {
-      "developer_id": "4ff8119a1246eed6",
-      "rank_by_launches": 80,
-      "coins_tracked": 738,
-      "confirmed_graduations": 26,
-      "minimum_graduation_rate": 0.03523,
+      "developer_id": "07e93c446f9216e1",
+      "rank_by_launches": 20,
+      "coins_tracked": 1510,
+      "confirmed_graduations": 29,
+      "minimum_graduation_rate": 0.019205,
       "graduation_rank": 12
     },
     {
-      "developer_id": "a4eb436bfb11ad16",
-      "rank_by_launches": 33,
-      "coins_tracked": 1069,
-      "confirmed_graduations": 25,
-      "minimum_graduation_rate": 0.023386,
+      "developer_id": "8ae419b3c371e551",
+      "rank_by_launches": 29,
+      "coins_tracked": 1339,
+      "confirmed_graduations": 28,
+      "minimum_graduation_rate": 0.020911,
       "graduation_rank": 13
     },
     {
-      "developer_id": "8ec99bbef8962bec",
-      "rank_by_launches": 12,
-      "coins_tracked": 1827,
-      "confirmed_graduations": 24,
-      "minimum_graduation_rate": 0.013136,
+      "developer_id": "a4eb436bfb11ad16",
+      "rank_by_launches": 34,
+      "coins_tracked": 1070,
+      "confirmed_graduations": 25,
+      "minimum_graduation_rate": 0.023364,
       "graduation_rank": 14
     },
     {
-      "developer_id": "8ae419b3c371e551",
-      "rank_by_launches": 31,
-      "coins_tracked": 1223,
-      "confirmed_graduations": 23,
-      "minimum_graduation_rate": 0.018806,
+      "developer_id": "8ec99bbef8962bec",
+      "rank_by_launches": 13,
+      "coins_tracked": 1827,
+      "confirmed_graduations": 24,
+      "minimum_graduation_rate": 0.013136,
       "graduation_rank": 15
     },
     {
+      "developer_id": "85151771f9134c7e",
+      "rank_by_launches": 23,
+      "coins_tracked": 1488,
+      "confirmed_graduations": 22,
+      "minimum_graduation_rate": 0.014785,
+      "graduation_rank": 16
+    },
+    {
+      "developer_id": "d9052d94d86dbd61",
+      "rank_by_launches": 78,
+      "coins_tracked": 821,
+      "confirmed_graduations": 21,
+      "minimum_graduation_rate": 0.025579,
+      "graduation_rank": 17
+    },
+    {
       "developer_id": "e2452d0baefec4b6",
-      "rank_by_launches": 11,
+      "rank_by_launches": 12,
       "coins_tracked": 1861,
       "confirmed_graduations": 21,
       "minimum_graduation_rate": 0.011284,
-      "graduation_rank": 16
+      "graduation_rank": 18
     },
     {
       "developer_id": "64991da96bb91ad9",
@@ -142,163 +158,147 @@
       "coins_tracked": 2585,
       "confirmed_graduations": 20,
       "minimum_graduation_rate": 0.007737,
-      "graduation_rank": 17
-    },
-    {
-      "developer_id": "d9052d94d86dbd61",
-      "rank_by_launches": 82,
-      "coins_tracked": 773,
-      "confirmed_graduations": 19,
-      "minimum_graduation_rate": 0.02458,
-      "graduation_rank": 18
-    },
-    {
-      "developer_id": "2ac9f64456974590",
-      "rank_by_launches": 20,
-      "coins_tracked": 1379,
-      "confirmed_graduations": 19,
-      "minimum_graduation_rate": 0.013778,
       "graduation_rank": 19
     },
     {
-      "developer_id": "85151771f9134c7e",
-      "rank_by_launches": 21,
-      "coins_tracked": 1467,
+      "developer_id": "eb1e6456b7521609",
+      "rank_by_launches": 33,
+      "coins_tracked": 1258,
       "confirmed_graduations": 19,
-      "minimum_graduation_rate": 0.012952,
+      "minimum_graduation_rate": 0.015103,
       "graduation_rank": 20
     },
     {
-      "developer_id": "eb1e6456b7521609",
-      "rank_by_launches": 32,
-      "coins_tracked": 1211,
-      "confirmed_graduations": 18,
-      "minimum_graduation_rate": 0.014864,
+      "developer_id": "2ac9f64456974590",
+      "rank_by_launches": 24,
+      "coins_tracked": 1390,
+      "confirmed_graduations": 19,
+      "minimum_graduation_rate": 0.013669,
       "graduation_rank": 21
     },
     {
-      "developer_id": "68e450448dd0df6f",
-      "rank_by_launches": 75,
-      "coins_tracked": 787,
-      "confirmed_graduations": 17,
-      "minimum_graduation_rate": 0.021601,
+      "developer_id": "e7f15be1a89f6402",
+      "rank_by_launches": 14,
+      "coins_tracked": 1801,
+      "confirmed_graduations": 19,
+      "minimum_graduation_rate": 0.01055,
       "graduation_rank": 22
     },
     {
-      "developer_id": "d8e08bb904008ce6",
-      "rank_by_launches": 30,
-      "coins_tracked": 1227,
+      "developer_id": "68e450448dd0df6f",
+      "rank_by_launches": 80,
+      "coins_tracked": 787,
       "confirmed_graduations": 17,
-      "minimum_graduation_rate": 0.013855,
+      "minimum_graduation_rate": 0.021601,
       "graduation_rank": 23
     },
     {
-      "developer_id": "b9c0974b1bfe89ec",
-      "rank_by_launches": 28,
-      "coins_tracked": 1307,
+      "developer_id": "b9945a454f7bc975",
+      "rank_by_launches": 47,
+      "coins_tracked": 1078,
       "confirmed_graduations": 17,
-      "minimum_graduation_rate": 0.013007,
+      "minimum_graduation_rate": 0.01577,
       "graduation_rank": 24
     },
     {
-      "developer_id": "b9945a454f7bc975",
-      "rank_by_launches": 51,
-      "coins_tracked": 1004,
-      "confirmed_graduations": 15,
-      "minimum_graduation_rate": 0.01494,
+      "developer_id": "b9c0974b1bfe89ec",
+      "rank_by_launches": 31,
+      "coins_tracked": 1322,
+      "confirmed_graduations": 17,
+      "minimum_graduation_rate": 0.012859,
       "graduation_rank": 25
     },
     {
-      "developer_id": "ff26cf985d0274ab",
-      "rank_by_launches": 42,
-      "coins_tracked": 1081,
-      "confirmed_graduations": 15,
-      "minimum_graduation_rate": 0.013876,
+      "developer_id": "d8e08bb904008ce6",
+      "rank_by_launches": 28,
+      "coins_tracked": 1333,
+      "confirmed_graduations": 17,
+      "minimum_graduation_rate": 0.012753,
       "graduation_rank": 26
+    },
+    {
+      "developer_id": "ff26cf985d0274ab",
+      "rank_by_launches": 39,
+      "coins_tracked": 1158,
+      "confirmed_graduations": 15,
+      "minimum_graduation_rate": 0.012953,
+      "graduation_rank": 27
     },
     {
       "developer_id": "45342299a556a402",
       "rank_by_launches": 18,
-      "coins_tracked": 1404,
+      "coins_tracked": 1445,
       "confirmed_graduations": 15,
-      "minimum_graduation_rate": 0.010684,
-      "graduation_rank": 27
-    },
-    {
-      "developer_id": "e7f15be1a89f6402",
-      "rank_by_launches": 15,
-      "coins_tracked": 1602,
-      "confirmed_graduations": 15,
-      "minimum_graduation_rate": 0.009363,
+      "minimum_graduation_rate": 0.010381,
       "graduation_rank": 28
     },
     {
       "developer_id": "76240e350da685ac",
-      "rank_by_launches": 74,
-      "coins_tracked": 813,
+      "rank_by_launches": 77,
+      "coins_tracked": 842,
       "confirmed_graduations": 14,
-      "minimum_graduation_rate": 0.01722,
+      "minimum_graduation_rate": 0.016627,
       "graduation_rank": 29
     },
     {
       "developer_id": "589c106c05d03edc",
-      "rank_by_launches": 59,
-      "coins_tracked": 910,
+      "rank_by_launches": 62,
+      "coins_tracked": 931,
       "confirmed_graduations": 14,
-      "minimum_graduation_rate": 0.015385,
+      "minimum_graduation_rate": 0.015038,
       "graduation_rank": 30
     },
     {
       "developer_id": "8f17846a20b16cc1",
       "rank_by_launches": 6,
-      "coins_tracked": 2470,
-      "confirmed_graduations": 13,
-      "minimum_graduation_rate": 0.005263,
+      "coins_tracked": 2511,
+      "confirmed_graduations": 14,
+      "minimum_graduation_rate": 0.005575,
       "graduation_rank": 31
     },
     {
       "developer_id": "4521b8ae0c4922b2",
-      "rank_by_launches": 91,
-      "coins_tracked": 707,
+      "rank_by_launches": 92,
+      "coins_tracked": 746,
       "confirmed_graduations": 12,
-      "minimum_graduation_rate": 0.016973,
+      "minimum_graduation_rate": 0.016086,
       "graduation_rank": 32
-    },
-    {
-      "developer_id": "efa8b0b8e558fcce",
-      "rank_by_launches": 34,
-      "coins_tracked": 1198,
-      "confirmed_graduations": 12,
-      "minimum_graduation_rate": 0.010017,
-      "graduation_rank": 33
-    },
-    {
-      "developer_id": "e03ed6199e9f8130",
-      "rank_by_launches": 9,
-      "coins_tracked": 2159,
-      "confirmed_graduations": 12,
-      "minimum_graduation_rate": 0.005558,
-      "graduation_rank": 34
     },
     {
       "developer_id": "2d2e52184c7bd2a5",
       "rank_by_launches": 44,
-      "coins_tracked": 1034,
-      "confirmed_graduations": 11,
-      "minimum_graduation_rate": 0.010638,
-      "graduation_rank": 35
+      "coins_tracked": 1101,
+      "confirmed_graduations": 12,
+      "minimum_graduation_rate": 0.010899,
+      "graduation_rank": 33
     },
     {
       "developer_id": "8e1e0dc070e31c36",
-      "rank_by_launches": 40,
-      "coins_tracked": 1058,
-      "confirmed_graduations": 11,
-      "minimum_graduation_rate": 0.010397,
+      "rank_by_launches": 42,
+      "coins_tracked": 1104,
+      "confirmed_graduations": 12,
+      "minimum_graduation_rate": 0.01087,
+      "graduation_rank": 34
+    },
+    {
+      "developer_id": "efa8b0b8e558fcce",
+      "rank_by_launches": 35,
+      "coins_tracked": 1198,
+      "confirmed_graduations": 12,
+      "minimum_graduation_rate": 0.010017,
+      "graduation_rank": 35
+    },
+    {
+      "developer_id": "e03ed6199e9f8130",
+      "rank_by_launches": 9,
+      "coins_tracked": 2161,
+      "confirmed_graduations": 12,
+      "minimum_graduation_rate": 0.005553,
       "graduation_rank": 36
     },
     {
       "developer_id": "941ccc0f71efcb74",
-      "rank_by_launches": 24,
+      "rank_by_launches": 27,
       "coins_tracked": 1445,
       "confirmed_graduations": 11,
       "minimum_graduation_rate": 0.007612,
@@ -306,311 +306,311 @@
     },
     {
       "developer_id": "fbcaaf8afa213923",
-      "rank_by_launches": 88,
+      "rank_by_launches": 94,
       "coins_tracked": 770,
       "confirmed_graduations": 10,
       "minimum_graduation_rate": 0.012987,
       "graduation_rank": 38
     },
     {
-      "developer_id": "66bde7973b8416ed",
-      "rank_by_launches": 73,
-      "coins_tracked": 823,
+      "developer_id": "8b95ee4f55eb63d7",
+      "rank_by_launches": 85,
+      "coins_tracked": 779,
       "confirmed_graduations": 10,
-      "minimum_graduation_rate": 0.012151,
+      "minimum_graduation_rate": 0.012837,
       "graduation_rank": 39
     },
     {
-      "developer_id": "59a618e45b66b89c",
-      "rank_by_launches": 69,
-      "coins_tracked": 826,
+      "developer_id": "66bde7973b8416ed",
+      "rank_by_launches": 79,
+      "coins_tracked": 823,
       "confirmed_graduations": 10,
-      "minimum_graduation_rate": 0.012107,
+      "minimum_graduation_rate": 0.012151,
       "graduation_rank": 40
     },
     {
-      "developer_id": "b094ab721008fc58",
-      "rank_by_launches": 27,
-      "coins_tracked": 1225,
+      "developer_id": "59a618e45b66b89c",
+      "rank_by_launches": 73,
+      "coins_tracked": 862,
       "confirmed_graduations": 10,
-      "minimum_graduation_rate": 0.008163,
+      "minimum_graduation_rate": 0.011601,
       "graduation_rank": 41
+    },
+    {
+      "developer_id": "b094ab721008fc58",
+      "rank_by_launches": 30,
+      "coins_tracked": 1288,
+      "confirmed_graduations": 10,
+      "minimum_graduation_rate": 0.007764,
+      "graduation_rank": 42
     },
     {
       "developer_id": "4dfb9a3040fa51ed",
       "rank_by_launches": 72,
-      "coins_tracked": 819,
+      "coins_tracked": 905,
       "confirmed_graduations": 9,
-      "minimum_graduation_rate": 0.010989,
-      "graduation_rank": 42
-    },
-    {
-      "developer_id": "ca89971fc8c4cb04",
-      "rank_by_launches": 53,
-      "coins_tracked": 935,
-      "confirmed_graduations": 9,
-      "minimum_graduation_rate": 0.009626,
+      "minimum_graduation_rate": 0.009945,
       "graduation_rank": 43
     },
     {
-      "developer_id": "9bd4ce3d6185b5a0",
-      "rank_by_launches": 48,
-      "coins_tracked": 1032,
+      "developer_id": "ca89971fc8c4cb04",
+      "rank_by_launches": 56,
+      "coins_tracked": 935,
       "confirmed_graduations": 9,
-      "minimum_graduation_rate": 0.008721,
+      "minimum_graduation_rate": 0.009626,
       "graduation_rank": 44
     },
     {
-      "developer_id": "01b37130bf342e6e",
-      "rank_by_launches": 43,
-      "coins_tracked": 1077,
+      "developer_id": "9bd4ce3d6185b5a0",
+      "rank_by_launches": 46,
+      "coins_tracked": 1051,
       "confirmed_graduations": 9,
-      "minimum_graduation_rate": 0.008357,
+      "minimum_graduation_rate": 0.008563,
       "graduation_rank": 45
+    },
+    {
+      "developer_id": "01b37130bf342e6e",
+      "rank_by_launches": 45,
+      "coins_tracked": 1134,
+      "confirmed_graduations": 9,
+      "minimum_graduation_rate": 0.007937,
+      "graduation_rank": 46
+    },
+    {
+      "developer_id": "91a2d1e0db6dfe2f",
+      "rank_by_launches": 25,
+      "coins_tracked": 1525,
+      "confirmed_graduations": 9,
+      "minimum_graduation_rate": 0.005902,
+      "graduation_rank": 47
     },
     {
       "developer_id": "d9eca880f454d903",
       "rank_by_launches": 17,
-      "coins_tracked": 1492,
+      "coins_tracked": 1584,
       "confirmed_graduations": 9,
-      "minimum_graduation_rate": 0.006032,
-      "graduation_rank": 46
-    },
-    {
-      "developer_id": "76df6bc60b590d63",
-      "rank_by_launches": 100,
-      "coins_tracked": 726,
-      "confirmed_graduations": 8,
-      "minimum_graduation_rate": 0.011019,
-      "graduation_rank": 47
-    },
-    {
-      "developer_id": "7ecd5a1a41071d82",
-      "rank_by_launches": 63,
-      "coins_tracked": 879,
-      "confirmed_graduations": 8,
-      "minimum_graduation_rate": 0.009101,
+      "minimum_graduation_rate": 0.005682,
       "graduation_rank": 48
     },
     {
-      "developer_id": "8b95ee4f55eb63d7",
-      "rank_by_launches": 87,
-      "coins_tracked": 718,
-      "confirmed_graduations": 7,
-      "minimum_graduation_rate": 0.009749,
+      "developer_id": "76df6bc60b590d63",
+      "rank_by_launches": 95,
+      "coins_tracked": 764,
+      "confirmed_graduations": 8,
+      "minimum_graduation_rate": 0.010471,
       "graduation_rank": 49
     },
     {
-      "developer_id": "dab3c801cf732bc0",
-      "rank_by_launches": 86,
-      "coins_tracked": 762,
-      "confirmed_graduations": 7,
-      "minimum_graduation_rate": 0.009186,
+      "developer_id": "a6f8d3019ba0edaf",
+      "rank_by_launches": 71,
+      "coins_tracked": 793,
+      "confirmed_graduations": 8,
+      "minimum_graduation_rate": 0.010088,
       "graduation_rank": 50
     },
     {
-      "developer_id": "a6f8d3019ba0edaf",
-      "rank_by_launches": 67,
-      "coins_tracked": 772,
-      "confirmed_graduations": 7,
-      "minimum_graduation_rate": 0.009067,
+      "developer_id": "7ecd5a1a41071d82",
+      "rank_by_launches": 65,
+      "coins_tracked": 879,
+      "confirmed_graduations": 8,
+      "minimum_graduation_rate": 0.009101,
       "graduation_rank": 51
     },
     {
-      "developer_id": "9bc4f31f7e13d9b4",
-      "rank_by_launches": 37,
-      "coins_tracked": 942,
+      "developer_id": "dab3c801cf732bc0",
+      "rank_by_launches": 87,
+      "coins_tracked": 861,
       "confirmed_graduations": 7,
-      "minimum_graduation_rate": 0.007431,
+      "minimum_graduation_rate": 0.00813,
       "graduation_rank": 52
     },
     {
-      "developer_id": "9e8eeb22b5605313",
-      "rank_by_launches": 49,
-      "coins_tracked": 1021,
+      "developer_id": "9bc4f31f7e13d9b4",
+      "rank_by_launches": 40,
+      "coins_tracked": 942,
       "confirmed_graduations": 7,
-      "minimum_graduation_rate": 0.006856,
+      "minimum_graduation_rate": 0.007431,
       "graduation_rank": 53
     },
     {
-      "developer_id": "a25e5db1874ec3eb",
-      "rank_by_launches": 19,
-      "coins_tracked": 1481,
+      "developer_id": "9e8eeb22b5605313",
+      "rank_by_launches": 51,
+      "coins_tracked": 1021,
       "confirmed_graduations": 7,
-      "minimum_graduation_rate": 0.004727,
+      "minimum_graduation_rate": 0.006856,
       "graduation_rank": 54
     },
     {
-      "developer_id": "b0d32b07b50bcce6",
-      "rank_by_launches": 98,
-      "coins_tracked": 701,
-      "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.008559,
+      "developer_id": "a25e5db1874ec3eb",
+      "rank_by_launches": 21,
+      "coins_tracked": 1505,
+      "confirmed_graduations": 7,
+      "minimum_graduation_rate": 0.004651,
       "graduation_rank": 55
     },
     {
-      "developer_id": "77f19c54e36cc97f",
-      "rank_by_launches": 96,
-      "coins_tracked": 741,
+      "developer_id": "7eef2401ee215414",
+      "rank_by_launches": 91,
+      "coins_tracked": 756,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.008097,
+      "minimum_graduation_rate": 0.007937,
       "graduation_rank": 56
     },
     {
-      "developer_id": "934730a9f9bbadff",
-      "rank_by_launches": 85,
-      "coins_tracked": 788,
+      "developer_id": "276e28eeb44be2c2",
+      "rank_by_launches": 67,
+      "coins_tracked": 772,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.007614,
+      "minimum_graduation_rate": 0.007772,
       "graduation_rank": 57
     },
     {
-      "developer_id": "8447861b53063a9c",
-      "rank_by_launches": 81,
-      "coins_tracked": 789,
+      "developer_id": "934730a9f9bbadff",
+      "rank_by_launches": 90,
+      "coins_tracked": 791,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.007605,
+      "minimum_graduation_rate": 0.007585,
       "graduation_rank": 58
     },
     {
-      "developer_id": "723d27505fd2f00e",
-      "rank_by_launches": 60,
-      "coins_tracked": 842,
+      "developer_id": "8447861b53063a9c",
+      "rank_by_launches": 75,
+      "coins_tracked": 861,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.007126,
+      "minimum_graduation_rate": 0.006969,
       "graduation_rank": 59
     },
     {
-      "developer_id": "015a1a8b534b4948",
-      "rank_by_launches": 57,
-      "coins_tracked": 937,
+      "developer_id": "723d27505fd2f00e",
+      "rank_by_launches": 59,
+      "coins_tracked": 895,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.006403,
+      "minimum_graduation_rate": 0.006704,
       "graduation_rank": 60
     },
     {
-      "developer_id": "1c0496c5b9080d4e",
+      "developer_id": "c13600d56f1b7353",
       "rank_by_launches": 54,
-      "coins_tracked": 969,
+      "coins_tracked": 937,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.006192,
+      "minimum_graduation_rate": 0.006403,
       "graduation_rank": 61
     },
     {
-      "developer_id": "3e09111f516bc8be",
-      "rank_by_launches": 46,
-      "coins_tracked": 1041,
+      "developer_id": "015a1a8b534b4948",
+      "rank_by_launches": 60,
+      "coins_tracked": 937,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.005764,
+      "minimum_graduation_rate": 0.006403,
       "graduation_rank": 62
     },
     {
-      "developer_id": "91a2d1e0db6dfe2f",
-      "rank_by_launches": 36,
-      "coins_tracked": 1191,
+      "developer_id": "1c0496c5b9080d4e",
+      "rank_by_launches": 57,
+      "coins_tracked": 969,
       "confirmed_graduations": 6,
-      "minimum_graduation_rate": 0.005038,
+      "minimum_graduation_rate": 0.006192,
       "graduation_rank": 63
     },
     {
-      "developer_id": "276e28eeb44be2c2",
-      "rank_by_launches": 68,
-      "coins_tracked": 719,
-      "confirmed_graduations": 5,
-      "minimum_graduation_rate": 0.006954,
+      "developer_id": "3e09111f516bc8be",
+      "rank_by_launches": 48,
+      "coins_tracked": 1041,
+      "confirmed_graduations": 6,
+      "minimum_graduation_rate": 0.005764,
       "graduation_rank": 64
     },
     {
-      "developer_id": "13932823b7cbd741",
-      "rank_by_launches": 97,
-      "coins_tracked": 739,
-      "confirmed_graduations": 5,
-      "minimum_graduation_rate": 0.006766,
-      "graduation_rank": 65
-    },
-    {
-      "developer_id": "c13600d56f1b7353",
-      "rank_by_launches": 61,
-      "coins_tracked": 822,
-      "confirmed_graduations": 5,
-      "minimum_graduation_rate": 0.006083,
-      "graduation_rank": 66
-    },
-    {
       "developer_id": "f8816036dae0472a",
-      "rank_by_launches": 50,
+      "rank_by_launches": 52,
       "coins_tracked": 853,
       "confirmed_graduations": 5,
       "minimum_graduation_rate": 0.005862,
-      "graduation_rank": 67
+      "graduation_rank": 65
     },
     {
       "developer_id": "7f908fd66ee75c20",
-      "rank_by_launches": 62,
+      "rank_by_launches": 64,
       "coins_tracked": 855,
       "confirmed_graduations": 5,
       "minimum_graduation_rate": 0.005848,
-      "graduation_rank": 68
+      "graduation_rank": 66
     },
     {
       "developer_id": "29df65460300b6ad",
-      "rank_by_launches": 52,
-      "coins_tracked": 885,
+      "rank_by_launches": 53,
+      "coins_tracked": 984,
       "confirmed_graduations": 5,
-      "minimum_graduation_rate": 0.00565,
-      "graduation_rank": 69
+      "minimum_graduation_rate": 0.005081,
+      "graduation_rank": 67
     },
     {
       "developer_id": "6be3643376883584",
-      "rank_by_launches": 45,
-      "coins_tracked": 976,
+      "rank_by_launches": 37,
+      "coins_tracked": 1095,
       "confirmed_graduations": 5,
-      "minimum_graduation_rate": 0.005123,
-      "graduation_rank": 70
+      "minimum_graduation_rate": 0.004566,
+      "graduation_rank": 68
     },
     {
       "developer_id": "42ee1e670200b8fc",
-      "rank_by_launches": 29,
-      "coins_tracked": 1294,
+      "rank_by_launches": 32,
+      "coins_tracked": 1325,
       "confirmed_graduations": 5,
-      "minimum_graduation_rate": 0.003864,
-      "graduation_rank": 71
+      "minimum_graduation_rate": 0.003774,
+      "graduation_rank": 69
     },
     {
       "developer_id": "17f7c73934f50ed8",
-      "rank_by_launches": 95,
+      "rank_by_launches": 100,
       "coins_tracked": 708,
       "confirmed_graduations": 4,
       "minimum_graduation_rate": 0.00565,
+      "graduation_rank": 70
+    },
+    {
+      "developer_id": "92457f7bfbd9fbe4",
+      "rank_by_launches": 84,
+      "coins_tracked": 815,
+      "confirmed_graduations": 4,
+      "minimum_graduation_rate": 0.004908,
+      "graduation_rank": 71
+    },
+    {
+      "developer_id": "6114af43b095c60d",
+      "rank_by_launches": 83,
+      "coins_tracked": 823,
+      "confirmed_graduations": 4,
+      "minimum_graduation_rate": 0.00486,
       "graduation_rank": 72
     },
     {
       "developer_id": "6182192fc1e0b20d",
-      "rank_by_launches": 79,
-      "coins_tracked": 771,
+      "rank_by_launches": 63,
+      "coins_tracked": 850,
       "confirmed_graduations": 4,
-      "minimum_graduation_rate": 0.005188,
+      "minimum_graduation_rate": 0.004706,
       "graduation_rank": 73
     },
     {
-      "developer_id": "92457f7bfbd9fbe4",
-      "rank_by_launches": 78,
-      "coins_tracked": 815,
+      "developer_id": "1b08e4710c5ccac0",
+      "rank_by_launches": 70,
+      "coins_tracked": 859,
       "confirmed_graduations": 4,
-      "minimum_graduation_rate": 0.004908,
+      "minimum_graduation_rate": 0.004657,
       "graduation_rank": 74
     },
     {
-      "developer_id": "6114af43b095c60d",
-      "rank_by_launches": 77,
-      "coins_tracked": 823,
-      "confirmed_graduations": 4,
-      "minimum_graduation_rate": 0.00486,
+      "developer_id": "1beda2b21799e60a",
+      "rank_by_launches": 99,
+      "coins_tracked": 698,
+      "confirmed_graduations": 3,
+      "minimum_graduation_rate": 0.004298,
       "graduation_rank": 75
     },
     {
       "developer_id": "e6c6c2a86dc91d32",
-      "rank_by_launches": 92,
+      "rank_by_launches": 97,
       "coins_tracked": 712,
       "confirmed_graduations": 3,
       "minimum_graduation_rate": 0.004213,
@@ -618,7 +618,7 @@
     },
     {
       "developer_id": "50f472a499b48315",
-      "rank_by_launches": 71,
+      "rank_by_launches": 76,
       "coins_tracked": 841,
       "confirmed_graduations": 3,
       "minimum_graduation_rate": 0.003567,
@@ -626,10 +626,10 @@
     },
     {
       "developer_id": "4c0b2024bb169d18",
-      "rank_by_launches": 56,
-      "coins_tracked": 918,
+      "rank_by_launches": 50,
+      "coins_tracked": 1018,
       "confirmed_graduations": 3,
-      "minimum_graduation_rate": 0.003268,
+      "minimum_graduation_rate": 0.002947,
       "graduation_rank": 78
     },
     {
@@ -641,24 +641,24 @@
       "graduation_rank": 79
     },
     {
-      "developer_id": "1beda2b21799e60a",
-      "rank_by_launches": 94,
-      "coins_tracked": 696,
-      "confirmed_graduations": 2,
-      "minimum_graduation_rate": 0.002874,
-      "graduation_rank": 80
-    },
-    {
       "developer_id": "f3848d47ff61a13a",
-      "rank_by_launches": 66,
+      "rank_by_launches": 69,
       "coins_tracked": 788,
       "confirmed_graduations": 2,
       "minimum_graduation_rate": 0.002538,
+      "graduation_rank": 80
+    },
+    {
+      "developer_id": "fed60011aef5d8be",
+      "rank_by_launches": 81,
+      "coins_tracked": 834,
+      "confirmed_graduations": 2,
+      "minimum_graduation_rate": 0.002398,
       "graduation_rank": 81
     },
     {
       "developer_id": "a13f3f28dcb7a977",
-      "rank_by_launches": 70,
+      "rank_by_launches": 74,
       "coins_tracked": 848,
       "confirmed_graduations": 2,
       "minimum_graduation_rate": 0.002358,
@@ -666,7 +666,7 @@
     },
     {
       "developer_id": "5e306f792b167498",
-      "rank_by_launches": 58,
+      "rank_by_launches": 61,
       "coins_tracked": 927,
       "confirmed_graduations": 2,
       "minimum_graduation_rate": 0.002157,
@@ -674,31 +674,31 @@
     },
     {
       "developer_id": "45e01107c105ad2b",
-      "rank_by_launches": 13,
-      "coins_tracked": 1824,
+      "rank_by_launches": 11,
+      "coins_tracked": 1950,
       "confirmed_graduations": 2,
-      "minimum_graduation_rate": 0.001096,
+      "minimum_graduation_rate": 0.001026,
       "graduation_rank": 84
     },
     {
       "developer_id": "2d7782c0d4945c38",
       "rank_by_launches": 4,
-      "coins_tracked": 2597,
+      "coins_tracked": 2664,
       "confirmed_graduations": 2,
-      "minimum_graduation_rate": 0.00077,
+      "minimum_graduation_rate": 0.000751,
       "graduation_rank": 85
     },
     {
       "developer_id": "074e04ee89a4fb3f",
-      "rank_by_launches": 90,
-      "coins_tracked": 666,
+      "rank_by_launches": 88,
+      "coins_tracked": 697,
       "confirmed_graduations": 1,
-      "minimum_graduation_rate": 0.001502,
+      "minimum_graduation_rate": 0.001435,
       "graduation_rank": 86
     },
     {
       "developer_id": "caa67e7d4fae8a5c",
-      "rank_by_launches": 93,
+      "rank_by_launches": 98,
       "coins_tracked": 751,
       "confirmed_graduations": 1,
       "minimum_graduation_rate": 0.001332,
@@ -706,24 +706,24 @@
     },
     {
       "developer_id": "bbfba47157e5bab0",
-      "rank_by_launches": 39,
-      "coins_tracked": 1037,
+      "rank_by_launches": 41,
+      "coins_tracked": 1043,
       "confirmed_graduations": 1,
-      "minimum_graduation_rate": 0.000964,
+      "minimum_graduation_rate": 0.000959,
       "graduation_rank": 88
     },
     {
       "developer_id": "a1de10256c8c203b",
-      "rank_by_launches": 41,
-      "coins_tracked": 1090,
+      "rank_by_launches": 38,
+      "coins_tracked": 1160,
       "confirmed_graduations": 1,
-      "minimum_graduation_rate": 0.000917,
+      "minimum_graduation_rate": 0.000862,
       "graduation_rank": 89
     },
     {
       "developer_id": "4e99f51793587251",
       "rank_by_launches": 7,
-      "coins_tracked": 2200,
+      "coins_tracked": 2226,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 90
@@ -731,7 +731,7 @@
     {
       "developer_id": "9624508406fc7eae",
       "rank_by_launches": 8,
-      "coins_tracked": 2076,
+      "coins_tracked": 2086,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 91
@@ -746,7 +746,7 @@
     },
     {
       "developer_id": "6adc57e15b90b309",
-      "rank_by_launches": 14,
+      "rank_by_launches": 15,
       "coins_tracked": 1733,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
@@ -755,14 +755,14 @@
     {
       "developer_id": "9521705a27303df7",
       "rank_by_launches": 26,
-      "coins_tracked": 1253,
+      "coins_tracked": 1466,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 94
     },
     {
       "developer_id": "976ef3b9958ba5e2",
-      "rank_by_launches": 35,
+      "rank_by_launches": 36,
       "coins_tracked": 1193,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
@@ -770,7 +770,7 @@
     },
     {
       "developer_id": "6b7920951e3f1820",
-      "rank_by_launches": 55,
+      "rank_by_launches": 58,
       "coins_tracked": 954,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
@@ -778,32 +778,32 @@
     },
     {
       "developer_id": "4e1facb6e2db3299",
-      "rank_by_launches": 65,
+      "rank_by_launches": 68,
       "coins_tracked": 859,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 97
     },
     {
-      "developer_id": "830e3f430f2df75b",
-      "rank_by_launches": 76,
-      "coins_tracked": 808,
+      "developer_id": "1625ce5a8250a0e7",
+      "rank_by_launches": 96,
+      "coins_tracked": 809,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 98
     },
     {
-      "developer_id": "cad63def52c2b3a5",
-      "rank_by_launches": 83,
-      "coins_tracked": 793,
+      "developer_id": "830e3f430f2df75b",
+      "rank_by_launches": 82,
+      "coins_tracked": 808,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 99
     },
     {
-      "developer_id": "2bbc462c1cf8faa8",
-      "rank_by_launches": 99,
-      "coins_tracked": 732,
+      "developer_id": "cad63def52c2b3a5",
+      "rank_by_launches": 89,
+      "coins_tracked": 793,
       "confirmed_graduations": 0,
       "minimum_graduation_rate": 0.0,
       "graduation_rank": 100
@@ -811,11 +811,275 @@
   ],
   "confirmed_coins": [
     {
+      "coin_id": "a5737c05979b0898520ddae43a8680bc21c1c0986c153d934f8aab987c537a5d",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-02",
+      "graduated": true,
+      "graduated_at": 1796174384,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "3cf4d2b07fbd17aee0844d7cef95c5bbe52bfc3b1222c4cc2dbc58b648cc1608",
+      "developer_id": "b3ec3c0c24f5808e",
+      "launch_date": "2026-12-02",
+      "graduated": true,
+      "graduated_at": 1796179738,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "1ba5602055e8114de8cff3a78c93e062183ed4081c81cfd797d20cc1a35f1703",
+      "developer_id": "91a2d1e0db6dfe2f",
+      "launch_date": "2026-12-02",
+      "graduated": true,
+      "graduated_at": 1796170274,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "0a97ef5f7598a4d95b038dfe2b7a97b3bac8e6660a079b8a4dad72e4848dd3c9",
+      "developer_id": "4ff8119a1246eed6",
+      "launch_date": "2026-12-02",
+      "graduated": true,
+      "graduated_at": 1796177309,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ff989df584d6c2c2ee91533f9a031c52053e65c36d72a0df6053f6bf24bc6cc2",
+      "developer_id": "1b08e4710c5ccac0",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796112217,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "fe8dd4e233aa21a3e96915b02addba1c771126087dd8e68ec0f4193f73bc87f4",
+      "developer_id": "ae68f05caa6770da",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796158571,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "fd2fa97a3d88f7182ffbddf852a3ed4bd5bfe283db0bbfff5120736d8bbee36f",
+      "developer_id": "389f3f021bd508b6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166112,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "fbb81f7f8b5c1db6f51bcea246fca8670cce1e667040345f6401b79065524984",
       "developer_id": "7905f019c170b71b",
       "launch_date": "2026-12-01",
       "graduated": true,
       "graduated_at": 1796089301,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "fa48042b4aae029dba26d3e4fc737479175f4b7e9d86aa9be3c1e89ea88ac80f",
+      "developer_id": "befbdf66b81995ce",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796112704,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "fa206cb4d49a8e9679417d5803469f19bb42c1ae322a55337f54a2d000366242",
+      "developer_id": "c4bce8e7e100d258",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166074,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "fa032040c3fd33bf7b2c445fd7267961586d4907524a561dc807f3409cf938cb",
+      "developer_id": "eaba873dc92de9e8",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796128291,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f87445be81453a1a7eaefb9b126d6e7c0db0ce57b6584d19024efebea65a4c18",
+      "developer_id": "85151771f9134c7e",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796153847,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f856d9ebf73265255ed77d0417ad5f58b2107804b6473d275ca91cd238be8b53",
+      "developer_id": "9fc0454919a46163",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796151565,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f6373b598a44535078867d3d6a56411cd5de5c602259ac71e9bf5d9e7c37c401",
+      "developer_id": "7905f019c170b71b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796094029,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f5b3787d7c8ab93209f51f35f9f52930cce25a67773d181e46a55a1cc20c6fbd",
+      "developer_id": "b0f3a6e5f2921b92",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796156302,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f4d03e60e371b0e43ffb28231f02b2b2cfe5ea5b6fef776b4ba546bfae466256",
+      "developer_id": "ae68f05caa6770da",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796140232,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f31dad3ec12cebd58c84edc2d4eefc027c06f9ea6a6be3b33e30ca6667081ab6",
+      "developer_id": "f5769f2d623ab79b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796151265,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f1f2051703e7833b54aa62f64a74657b2a239166d372f21c9dbe90c384df8dd2",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796088381,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f1d56e390751f529cfefc146740410b93012a68b6110add558da1681c9fabb34",
+      "developer_id": "f4e23235b6f2328a",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796157230,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f1a578d133491c712bad1dc887eff392f440de3a3a3f1dbd99a770cc2396ca08",
+      "developer_id": "8ae419b3c371e551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796144091,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f0cbb709fef2df85840c1006b90619a1b6370bb8bb9562248e65d961325447c8",
+      "developer_id": "5776337a9236c6a1",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796167641,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ef11b80adb096e4a4859182d18d752fdf60b389bc3c6b496b4509cc493c2cebd",
+      "developer_id": "8b95ee4f55eb63d7",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166105,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ee2770b8f36250009857725308dcfa6223cdc67ec145dd6f20ee9219de35b9b2",
+      "developer_id": "8ae419b3c371e551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796168837,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ed34cf160c1fc949d0a49681e53b9fa0eea730678495c4807e49f5d03382bb2e",
+      "developer_id": "ae53ee1e1a4bcf06",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796133892,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "e6393b157ea245c469b1c53c1aca523fec2dcba7f4578c9c112dc3de0cee8ce4",
+      "developer_id": "b6709f7311186207",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796138997,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "e62d0f42646e35958d16289775e89a53d429feee33d23c905e6521ecb2a0b9d8",
+      "developer_id": "32298422fdf9d26f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796133455,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "e0cba87e94e4a38f4462c2fb0ac116fa835faca647665c0ee913458dc46cf80e",
+      "developer_id": "99afe7fe4a2c242f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796114455,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "dfe05b7b78bda72643ead2715d4604ef828bf628d325ba6c60b57363ef81233d",
+      "developer_id": "cc51559097e517ae",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166235,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "dec504928ca071d8d45cbe565d88f32e81fc25c506283e47994fdeaf89255bce",
+      "developer_id": "60d023c2073efe0f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796102146,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ddc046a755a54f1d688d9187e1118f4ec4138f881cf8d71dff47dfa81c305af8",
+      "developer_id": "eb1e6456b7521609",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796102206,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "db8b7d3d068686a9589d7ee55371ef3ac86a022b0e74111f72e12f3bef830c10",
+      "developer_id": "e7f15be1a89f6402",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166671,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "da38bc62e53cfb1464e15c8c0b3195938f514c077163a33ff30376a39e518134",
+      "developer_id": "e7f15be1a89f6402",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796148107,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d846dddbd7b32f872a732b136698633d4e18e72d567408a3a762cb9c426e5653",
+      "developer_id": "97719ecdc0179d13",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796096474,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d6c3fd8b9da43bfe770511077cdc86d4f31d2299e7330f9723800d5109df6987",
+      "developer_id": "c1d2e16a8873eb9b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796161800,
       "source": "graduation_feed"
     },
     {
@@ -827,11 +1091,115 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "d490a9c265819b6a006abe54af3e0800bed79b254fc12038eab90452c999b36e",
+      "developer_id": "53b31b6afec45580",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796097720,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d3d876cbbe23f38af66f5969d6c003e14b2aafc85d072251a64657a59db2f1f3",
+      "developer_id": "d9052d94d86dbd61",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796149972,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d3d285fba5462fa55ab6849218574095e8a1ae7eb60ccb9dadd85533495c8b78",
+      "developer_id": "f4e23235b6f2328a",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796155596,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d2efc4a983a9ba34b170aa4b284884d0b7aad804696ee53cc79972eecd0f124c",
+      "developer_id": "389f3f021bd508b6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166149,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "cffc919e4e2bd4d12515aae0c4af2fe2fe399b5fec4843531be7afddc1783c33",
+      "developer_id": "dd8beb7e1277cabe",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796137821,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ce3d217d00bc8227bf2e2025d95e739ba9f5a1915ad8774ac6bf957262aeac34",
+      "developer_id": "373930b5eeaabddb",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796133982,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "cb49a8720dffb2865c50f73d27205e210fe99f06243e761134ac757c61c415c4",
+      "developer_id": "b2bf121b5a316442",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796143066,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "caff26649b27139706c78ba3c03a2348d0e7dd4914a9b51883d5f3b0edee670e",
+      "developer_id": "c6f667faa437d7aa",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796131190,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "c9c1e5ea6bee9571f641725a88edf1ebed9f66f448a543709cbeded61db56996",
       "developer_id": "4ff8119a1246eed6",
       "launch_date": "2026-12-01",
       "graduated": true,
       "graduated_at": 1796088868,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c9b010a87a252a8b69030a9365354b9d6d39404f35e44fd7b259f3a6c2ea7085",
+      "developer_id": "c8afe73fc23d51ba",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796144014,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c69355041b5ecb45463fc46545b2d8b6dcdefad98ef5ad836659395dd4151af4",
+      "developer_id": "2826b7f6276c81d1",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796148409,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c6801ac2114e31f5955a1c88bfaab30191572e5cd621b564a5919fa59d8892fb",
+      "developer_id": "7326e756129de207",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796161332,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c328a42573fe7642a18919f1a31ba22760e40de2e245cd6848be6843f3af1e66",
+      "developer_id": "75f0607055bd3584",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796134723,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "bfb5a6e6bb9e8eff848591b5af98040312940ff89d6597fc156c13c01268c688",
+      "developer_id": "36e56c6a65b493cb",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796136318,
       "source": "graduation_feed"
     },
     {
@@ -843,11 +1211,147 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "ba3b90d35f9d33e2f8a257f5a3722268ec6ca1cc3f4715ab28715aca4afb78e5",
+      "developer_id": "6ceb5dbc1106d3da",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796154058,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "b4550d7372c3824f27a618ce375f7d56b400d4ed8d946e3331af0a3840acd12a",
+      "developer_id": "73d475335503895b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796151623,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "b3868147e2860c8253bf0534cc6b7295dc56037aacae83697136c8aab4b21d95",
+      "developer_id": "cc51559097e517ae",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796143801,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ae17085b5f2bf75f8b19b57e75ae869ac4d1bdb5804800cf19955202459ce006",
+      "developer_id": "4ce81dd81f97f5a4",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796150456,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "aa7f2637e74dc7f19c854e64b2abb50e12dc43a36c89b5d498379a6f0682e3d6",
+      "developer_id": "8e1e0dc070e31c36",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796110932,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "aa44737f6c3136f1ce3a208188a0cfe39be348517cf1b6e20c5d4720fadf65b4",
+      "developer_id": "befbdf66b81995ce",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796109923,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a99436af0530b2792ff4947529c21ff25dc223d279246c868b2b57d94fc09a3e",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796087321,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a96a956c357d7535dafffb81e40f1fc87c6806b0136703438693df5fcdff4665",
+      "developer_id": "efab23d045729262",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796156405,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a60e3b0c1222fda19a02408e8516695a2c914611b25dcf72837a6dae56b0aa85",
+      "developer_id": "c8afe73fc23d51ba",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166130,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a513f77a997fd1b0cf7f9e959cdac6c109ff2be54103697aab31735ab95ca8ce",
+      "developer_id": "91a2d1e0db6dfe2f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796103835,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a3988dd5ef102c7982b8713949c8d68ccbd3293269853913c3a5fb48859c95e2",
+      "developer_id": "b9945a454f7bc975",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796161018,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a2ec9c578dd8d3a26ec38abc93f656a16d22de572a7fc9c21bfcf87e68041f61",
+      "developer_id": "8b95ee4f55eb63d7",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796149984,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a225dd07defca203130a47ddb9fb227b59423f0ef1f7c6988099a6953fca456a",
+      "developer_id": "2de46a9ec044da65",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796102187,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a042d4cd2b9727ab8efee18fede424c09feda58defa26f88dcf6b32605915dca",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796168251,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "9fc091a1a499d264b7305538a1dc9fc7c7e23a34b7885e5686659d6619c2e64d",
       "developer_id": "07e93c446f9216e1",
       "launch_date": "2026-12-01",
       "graduated": true,
       "graduated_at": 1796085515,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "9cd5244b5017d4521fb6ffbe8cb3989ef9b1ff1ac6507d734df512f8c41e971f",
+      "developer_id": "85151771f9134c7e",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796153323,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "9bdd94445a18a02a457d310087554f100e6991632b18a74d04a11da13b023502",
+      "developer_id": "befbdf66b81995ce",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796109817,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "993a8396dc6c99ff0f7f011364950bb8ebc961fc67ac7b0c71eab4e79c90e40a",
+      "developer_id": "c7677068abdb0e0b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796139654,
       "source": "graduation_feed"
     },
     {
@@ -859,11 +1363,507 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "9516c8a5228a5cc8c44dd8f23d41c5e9a371f13f8f29e45cb1b30cf9fb9aac4d",
+      "developer_id": "68abe258aa4d9d00",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796148141,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "93f5729e736f9ddfc22f6f832858860ac251ac21d8beb271b2a896aa14165476",
+      "developer_id": "6ceb5dbc1106d3da",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796144805,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "92e57369a59ce931bc76ac6c6687b84b4537fc4b4ad53606a29392a410a36e19",
+      "developer_id": "8b95ee4f55eb63d7",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796163870,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "8f5c90f85ec6bb1e159d9553a611cc32a3c57e1b08e6b306d2b2de71afb9ffe6",
+      "developer_id": "8ae419b3c371e551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796143201,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "8d03a3363144ac262a3e2fb9332868e641fce6c6ea588a9b3a659c69b1680b80",
+      "developer_id": "6ceb5dbc1106d3da",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796108964,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "88cd8004eebe5c57ec6c8cdac788588929bb68235581bf323160b8d9131cd66e",
+      "developer_id": "889575fd6ac2b3c3",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796149977,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "88c661fa3b53a80ab0968c5fd8969c2de03af098ea03f7bd4462ce62978aaaad",
+      "developer_id": "4ff8119a1246eed6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796096326,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "871fb195ad03b4f00754dea62636217afe134ad726ae81c3031106424c53cde8",
+      "developer_id": "8ae419b3c371e551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796146591,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "86273816dcf7f893f34cb338c972db85adfe654980833c834674943189029db5",
+      "developer_id": "1b08e4710c5ccac0",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796099101,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "85c79f89d94cd873a425bb4be6f22d43b03ddca20478e74398ab3dcd05021559",
+      "developer_id": "e7f15be1a89f6402",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796167255,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "81aa51afa6768aa78d08ab140c9f02c85b37ea5de4eb513616826eede04ac567",
+      "developer_id": "389f3f021bd508b6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796167981,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "7ac13ca4d17a60b6c7a10fd5893b0bec778116e012a28e65c9e95792c434de55",
+      "developer_id": "36e56c6a65b493cb",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796136587,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "7a11918a4742aa0d1b43d956c4be7bd1cd181753c9d89d5dafe6e64cc9cac942",
+      "developer_id": "fed60011aef5d8be",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796133675,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "78fcc40d39fc5f6ba8dfcba102b4955eb015a42430421830e606f6bba9ad65df",
+      "developer_id": "c13600d56f1b7353",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796164380,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "76f3bd2221a9e8864614bc438a633f31c489b7fbac9e3af04d78a3353f01916a",
+      "developer_id": "a1579ad4b05029ff",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796150578,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "763daa3e33233af1fd3c122a36d1fdbd88f52f58277f51b4e4c148e65323c056",
+      "developer_id": "b3ec3c0c24f5808e",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796147941,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "73940d00a5808a6e016eda9816203073863ee70ccfe95d2b40a574c30bc6fa62",
+      "developer_id": "eaba873dc92de9e8",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796138283,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "70c7153d5d1d22ad91ea272d4866af5a639ed453fb1485b38ca414eaf4c0045c",
+      "developer_id": "c7677068abdb0e0b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796126269,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "70b7d1c4928dfebbef1ffd00a629663d9dcfdc3bc33c0653c63e17fcf3538570",
+      "developer_id": "276e28eeb44be2c2",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796149969,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "6f6229ddcba66c90407c4fbfdd2c264cfc2120ccaaeee0e47ccd0ddefc2d6cb3",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796149288,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "6c1129612d4da1103a874ec0ee857fa4151432aa933b9d22e2edcfea37f94f0d",
+      "developer_id": "c4551d139023f50e",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796130736,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "6bc0d8f2624094890e491f38971c22c74efcfbb0c21c0d19bd518ffe71942c89",
+      "developer_id": "639570b214655d98",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796101571,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "67186c4d60a29b5d7e12d9112b82b2f977464ffbfe793fcf6c07f0c24d82b93b",
+      "developer_id": "e7f15be1a89f6402",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796161905,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "66103a8dc2c3097ee1028789bbd97ebe41f939091ab002b32134de5cf05d5e55",
+      "developer_id": "b3c04c32dc85d00c",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796155539,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "66006d1801d9fc1ecabca408ee263e4ab98cc0c9aefb36997a9e85faf59ab89a",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796138957,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "65d463a5594934f5818c8fcec13dd37333dc6de1815db388a9d46ef612171616",
+      "developer_id": "4ff8119a1246eed6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796090950,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "5fe9cda82c2fad336d65bc433c80adfb2242b0363f89271637d21bb08b49307c",
+      "developer_id": "c8afe73fc23d51ba",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166176,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "5b94a351de90f5968729435ef552960870f3dd2af24938c53921151e79990878",
+      "developer_id": "73d475335503895b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796157237,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "57d10a59bc4666bb349a4c71d4ed4b0aa8a9d26bee5728c54360454498a8ba2c",
+      "developer_id": "eaba873dc92de9e8",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796109618,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "57440737d46e0eb4916a8a1595e2b22c9548266f9fac7089d1a6d75706ef87b8",
+      "developer_id": "b2bf121b5a316442",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796138673,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "53608b0c25d40125ea297c11eff138dc87ffe1c0eeab7f193396f772c08dbf73",
+      "developer_id": "eaba873dc92de9e8",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796108251,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "532b23dfe5a265d8b71bf8ccf7639cb0b253ee21dacd20318e234a1f31a9783e",
+      "developer_id": "9fc0454919a46163",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796169724,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "52e78d6a96eecfe867180f16c0f77918457b51d65301a55c365675c6f06ec3e8",
+      "developer_id": "cc51559097e517ae",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796136464,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "50240b101760ea6acd837563add4329334207d3960b286376a4ee7f3cf2de6e7",
+      "developer_id": "4ff8119a1246eed6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796095633,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "4fe84e227f2c705feff525ede50b109cf0966cdd3b5818ce0d7da3dbfb580847",
+      "developer_id": "7905f019c170b71b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796165444,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "4c4b3d3a2e62bc3be1deb9a16f8b5121097b798a103dbddc8db667f3d2112a82",
+      "developer_id": "2d2e52184c7bd2a5",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796119755,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "4a6f64bcd1e4b09d114ea9cc4a159ddf0f724b3e8239295dabd6e79d875369b0",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796164461,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "49d3b0aad0d883164f2f78733550a3c8f018e203134e65ffc45a860932c02df8",
+      "developer_id": "85151771f9134c7e",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796152815,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "486af7ad90dc1895c8bb98beb569f6156fc695db21cb6e52318f278fefdae0c6",
+      "developer_id": "320677cab975ca9f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796155078,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "43618bb7bd18422abd27201ee8cc8cac512aef35ef96a28e506be25b5ca641e0",
+      "developer_id": "d9052d94d86dbd61",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796103744,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "42cc91b46fe743b0900dc472a2d6d5796572cc804f5ddcf6f7fc8d9c915b6b1c",
+      "developer_id": "b9945a454f7bc975",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796127230,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "3ea90d5ba11ff4cec0eb469b5500513296eaac51a3d6731636123b005f3c4a1d",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796137161,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "3abc1b60834a67a14a50f8bd849b84363b4e95327097ef7810a93f648beb1486",
+      "developer_id": "7eef2401ee215414",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796154381,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "36c6c71d27025bca7625ea93de285daf86336496cee31761b4c1446a5959927c",
+      "developer_id": "91a2d1e0db6dfe2f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796099620,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "3510af90c1a22c2a69a5f4b2b56278b7f67c32e3109a72bedc3a3d930e22eaad",
+      "developer_id": "df265589d84083d6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796163599,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "3462dd847ef64e3a03d4ef9beefebbc0cbec35a12dc82e03c09bc8155aa51f87",
+      "developer_id": "c6f667faa437d7aa",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796127022,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "307891aacf81429699a708c014aa4e7ea089052c8650f1421269d23737b32f2c",
+      "developer_id": "68abe258aa4d9d00",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796142547,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "2de46c08f89e16a2152eb0ac905ce135952b8f2265a7ecede93da284dbd94627",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796088201,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "2cabe25aa1a5cf89f26a11ff0b681e16132191160e1de8395852e3465f1830f5",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796084442,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "2b78fba116964a76f20509c902f64395f1a773eb05a7a31af8ce512c8790c9db",
+      "developer_id": "fed60011aef5d8be",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796138616,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "254d66dda8ddc8ef9e0a6a6a746b41ccd30622dbcce83db8547da09a9641c48c",
+      "developer_id": "8ae419b3c371e551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796149981,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "224feb8ce6bf697ba0653c280122a55303e4fd6449a3b726a3477a24f473d5f4",
       "developer_id": "f47fc3cd7f4e5b70",
       "launch_date": "2026-12-01",
       "graduated": true,
       "graduated_at": 1796089740,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "20c75188872015c97acde157f6a7079f8b1319067985c55870270c5701e845a2",
+      "developer_id": "2482e48585581702",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796113059,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "1a6e5c07b7cb9d1b660d699e530ce799ae70c88a64e060aba92b202ba5c98ff3",
+      "developer_id": "389f3f021bd508b6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796153343,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "175ce3c1825d2972d55c86515f3b9d8b39f4876fa8801cf0d0e79d12a273d440",
+      "developer_id": "17c7dbe6f175f551",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796140687,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "141fceb72002c9e241fed304bb64e72474dc612436dba061f0420256e5f39230",
+      "developer_id": "df265589d84083d6",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796166978,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "0c62cfcf19cd7d5d14342e868b8bc86791c0195d46ded3004877fe6b093f32fe",
+      "developer_id": "320677cab975ca9f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796152559,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "0be4c8084f8f89dc41282f8a714734cdea797948ecfff2cef54477eb2abe12c9",
+      "developer_id": "cc51559097e517ae",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796147895,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "0883334cd8366d95efb10001057263465fc07937929a50f52c498d6888b88d33",
+      "developer_id": "9fc0454919a46163",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796164164,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "05f023ba5b7d3e82edeb6f8097b6b564bfc4f6ddc01779eeb4580beb6e258c02",
+      "developer_id": "320677cab975ca9f",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796150263,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "036599971bbbbdfa055627b57370974fcee65643b866c768e35e4e5b24f14a06",
+      "developer_id": "99217da7d5702cdb",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796145418,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "02b6547c31269b5a772ed6ed8a2e3a260dbd3d5a1175b5e6bfb7e1afe16db291",
+      "developer_id": "7905f019c170b71b",
+      "launch_date": "2026-12-01",
+      "graduated": true,
+      "graduated_at": 1796106377,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "ff1901fd0007bb695c4579a208bdca5c8ad7df59a4af66f71109bc1c0b398b0a",
+      "developer_id": "eaba873dc92de9e8",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796081496,
       "source": "graduation_feed"
     },
     {
@@ -907,6 +1907,30 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "f4a7c7344160dfefc2dbd21375373b683961429a83dd8b1bcfc3e2f940082742",
+      "developer_id": "6bfd8772e81c1770",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796068278,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f45a5bde70498bb89ebf11f286c0aa0dc8ca1d13a1310fa18fcda629f65ecffe",
+      "developer_id": "913e632b36b9226a",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796015539,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "f35ffbaf3e389409efba32f022bb3908bf590b2f964bf155b79618f34cd295fa",
+      "developer_id": "913e632b36b9226a",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796000129,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "f2e56ccfbbc9e3d6d60bbcc3b00116c13bb6f4b3f72878ee85ede1b9a27f70dd",
       "developer_id": "2ac9f64456974590",
       "launch_date": "2026-11-30",
@@ -947,6 +1971,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "eb20a1206b62d1b15e5d868d87be7b8574d3a00c05384ab8219de46908dbdd0b",
+      "developer_id": "b3c04c32dc85d00c",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796048473,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "ea9db0eda518fcbab12a9f9bead4a1173019102e089c7eb93743c87f43fd39b8",
       "developer_id": "cc51559097e517ae",
       "launch_date": "2026-11-30",
@@ -968,6 +2000,14 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796036161,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "e71b44c639890be6dce6f9d6a2a1388f23d04fa4c868638da5cc550e4db74747",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796073117,
       "source": "graduation_feed"
     },
     {
@@ -1067,11 +2107,35 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "d748281d687cfa3d4378e9c563a99e14743f249645f79bc57b84462daec189b2",
+      "developer_id": "0c1c9101049ef1a9",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796068099,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d6fde65d00ed9fda8fb4072530cfe1d617fc04ec0561c6784b1205fcc7f64558",
+      "developer_id": "2de46a9ec044da65",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796143132,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "d1b75f59859a974f5fff674e6781b4498cf509ca1f4bbdf4319d866a3bdfea49",
       "developer_id": "99afe7fe4a2c242f",
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796025937,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "d11b3c45a83ceb25c1513f7f0e7978c301e75a7e1cad69e389bd576cac3fbeef",
+      "developer_id": "373930b5eeaabddb",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796041675,
       "source": "graduation_feed"
     },
     {
@@ -1107,6 +2171,30 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "c9de3f764093e0d776b0df760b3a83c21937ae114e663523e3c650e20398584f",
+      "developer_id": "ae68f05caa6770da",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796066186,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c921e7bc7ea1ac1ba24e7af6f2b45de80d71732dd34abd5903ec87f9f6b9d0f1",
+      "developer_id": "01b431a85a071c27",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796075789,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c7bc0f94f719923db9af1603d82d5c1c466178bced7442285cd4ec4e9e2210f8",
+      "developer_id": "715bbacb0479b912",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796055904,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "c68ecf3646afce8c0d766b61cbc5cb13e87b3343cb50d87f5ad9ba523864f375",
       "developer_id": "cc51559097e517ae",
       "launch_date": "2026-11-30",
@@ -1120,6 +2208,22 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796068712,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c3e69d7fb926d51aa0f52588fd03ae5e8ffccc1c350e2ad9668d580857e42789",
+      "developer_id": "baae270dc88cc71e",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796068184,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c16f063cca1fc27deca2a50bc033eba84da47f45df5ca372b1615758efbc789b",
+      "developer_id": "836f50230d572562",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796060687,
       "source": "graduation_feed"
     },
     {
@@ -1147,11 +2251,35 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "bce4b10a3409c91b6e292b88152da48fba5c3a17bb9ca2fb92ab264a6f1bf747",
+      "developer_id": "f486be1c67595779",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796053602,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "bb159ce57721b683885fc25a93f399466802881db7934283f4945aaa5d1293ab",
       "developer_id": "f3848d47ff61a13a",
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796036365,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "b9a4168e87f640bc9b96b7bc5d463f135013ca4d0c488b4c9d8c4033e00979fb",
+      "developer_id": "68abe258aa4d9d00",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796069372,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "b60dd236edcef8abd8ca718fe7a50113ce2004e36ab054c2c901d26df603fe55",
+      "developer_id": "a6f8d3019ba0edaf",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796063592,
       "source": "graduation_feed"
     },
     {
@@ -1315,6 +2443,22 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "861221a905bd3b8e3da841a958f08ee22040faca0b16e44166dc769bfd5988b8",
+      "developer_id": "983f004dc3bd6450",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796039697,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "83d3a77585ed5f1f4daf770d0a27a7257c2d9e01e753f468a16c38ac3ad666f6",
+      "developer_id": "4ff8119a1246eed6",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796062908,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "83186d3c756afecb58675cbee74d6519cacc1ff8a88e87dac67c73efe64b345f",
       "developer_id": "01d2f633db7080e7",
       "launch_date": "2026-11-30",
@@ -1344,6 +2488,22 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796064697,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "7d919388087dea9a8862bec91a15d3a66107bcb47ba3df65da081ea2ae04c84a",
+      "developer_id": "7326e756129de207",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796049462,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "7d083fcf0ba3023a58396757112a0af92e0ac7bb697b01d4565dcd8fb6aa7b69",
+      "developer_id": "b76c83d03769ffdd",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796077079,
       "source": "graduation_feed"
     },
     {
@@ -1379,6 +2539,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "72c1004d83190ad77e96c23d93cfc803b4fbd376ea42c9e776aeaa189c7adcb9",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796078577,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "729e47d1da5f8275304c800a44f5558b642bac51f160ca11195a503e6a92d6f1",
       "developer_id": "77669944d28d0bcb",
       "launch_date": "2026-11-30",
@@ -1400,6 +2568,14 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796081937,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "676b12c95127e5a91bb081087ed560b19f1a4af47e31d9152e1a78f560f32439",
+      "developer_id": "b93344f065823c69",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796027756,
       "source": "graduation_feed"
     },
     {
@@ -1491,6 +2667,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "577ea0cfc727a9b89476cf28687669ea34d4dfc844dfdb02c8178943c80c4ec5",
+      "developer_id": "6f41c0fe73e49cd6",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796079528,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "5736b5fc75f6fe3f54c0dd94214ad2c90594466150ee124b39435ea21b97fca8",
       "developer_id": "2d2e52184c7bd2a5",
       "launch_date": "2026-11-30",
@@ -1520,6 +2704,14 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796020949,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "53399d392bf884276ceac060f5cec1cfbcf0677b607754c63f18becc24112bbc",
+      "developer_id": "b93344f065823c69",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796018986,
       "source": "graduation_feed"
     },
     {
@@ -1595,6 +2787,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "3e5720b2248c89af3ea19d2738426166f64a2bd992dec149fc8b13e599d60839",
+      "developer_id": "8378b5f7b4526b8e",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796090855,
+      "source": "launch_feed"
+    },
+    {
       "coin_id": "3da567ac836c2bd7ed99dcc4729b47af4280130872d75bf670b23429d8f884ee",
       "developer_id": "7905f019c170b71b",
       "launch_date": "2026-11-30",
@@ -1616,6 +2816,14 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796079590,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "3bcb4a3d7d5986df382ca20d71e0cc0f2c9bfa30454d371709612642966364d0",
+      "developer_id": "6bfd8772e81c1770",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796061269,
       "source": "graduation_feed"
     },
     {
@@ -1696,6 +2904,22 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796079506,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "2102f2ecb581cd3d3b1e25d774fb6bb332a1d2b9cabfd3955e4466a74f39f95d",
+      "developer_id": "b93344f065823c69",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796017040,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "20d4be45347398c359d33bb8f8a3ad868f761b4884a834d56b2c82880c8cd3f7",
+      "developer_id": "8f17846a20b16cc1",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796050665,
       "source": "graduation_feed"
     },
     {
@@ -1803,6 +3027,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "0c3fa05b5d4ffd3ced0f22736d7924cb8c542a65a25b89b70ebdc3506c57f65f",
+      "developer_id": "8378b5f7b4526b8e",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796076802,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "0a3b02973776273e58723f87a5788fe0337a365769dcad6ec9692ed634626e00",
       "developer_id": "99afe7fe4a2c242f",
       "launch_date": "2026-11-30",
@@ -1816,6 +3048,14 @@
       "launch_date": "2026-11-30",
       "graduated": true,
       "graduated_at": 1796077542,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "04d23784ee0ac486425108bb49ce8b4221f785c077cdd92da5b37089ed031ca3",
+      "developer_id": "c1d2e16a8873eb9b",
+      "launch_date": "2026-11-30",
+      "graduated": true,
+      "graduated_at": 1796050932,
       "source": "graduation_feed"
     },
     {
@@ -1835,12 +3075,20 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "fcc7c64441a362a900b127b51f018b2b7f6463c4762ff76d881e3fcb567df2f8",
+      "developer_id": "1beda2b21799e60a",
+      "launch_date": "2026-11-29",
+      "graduated": true,
+      "graduated_at": 1796113209,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "fa68b382fc561ebdc18dad3eb07f87fe45af383e3d91c888ac73bbfdc47d57c9",
       "developer_id": "8c7138dd77cfa63d",
       "launch_date": "2026-11-29",
       "graduated": true,
       "graduated_at": 1795997900,
-      "source": "launch_feed"
+      "source": "graduation_feed"
     },
     {
       "coin_id": "f7126b8cce692b33bcdb954aa22099450f4bf23cf8d014075186fa185c7a9ca2",
@@ -2107,6 +3355,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "b9c86e9f9ab698445e3d1b5180aa1d0afe371c8d7ce15bc054252d6d072e3251",
+      "developer_id": "ae46088461fd444b",
+      "launch_date": "2026-11-29",
+      "graduated": true,
+      "graduated_at": 1796112411,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "b7549aeb704def5d5a2e3b062b620de66705324206a916348f7073ff0284d093",
       "developer_id": "befbdf66b81995ce",
       "launch_date": "2026-11-29",
@@ -2184,6 +3440,14 @@
       "launch_date": "2026-11-29",
       "graduated": true,
       "graduated_at": 1796049163,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "a150a3eabb55bbd578f07b216b062fc75c2016f984df8aab806c50fc5562f882",
+      "developer_id": "dd8beb7e1277cabe",
+      "launch_date": "2026-11-29",
+      "graduated": true,
+      "graduated_at": 1796112577,
       "source": "graduation_feed"
     },
     {
@@ -8123,6 +9387,14 @@
       "source": "graduation_feed"
     },
     {
+      "coin_id": "a9b18c73dbb7289878470e8d999201e5542a9f2cc4f1d64bd9372b2143678c96",
+      "developer_id": "e1c4b9707b79527d",
+      "launch_date": "2026-11-24",
+      "graduated": true,
+      "graduated_at": 1796091209,
+      "source": "graduation_feed"
+    },
+    {
       "coin_id": "9fb09e548a9d984307087cebdb5d21ced876b62a1e79ce1506bb00b3c59f6cdf",
       "developer_id": "5376f5646e643f16",
       "launch_date": "2026-11-24",
@@ -10272,6 +11544,14 @@
       "launch_date": "2026-11-22",
       "graduated": true,
       "graduated_at": 1795358343,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "c0f5684aa552263d8b326ac706cbad63b75c810b7a5d6bb114dc44bb926e173a",
+      "developer_id": "a94afa180289f1d1",
+      "launch_date": "2026-11-22",
+      "graduated": true,
+      "graduated_at": 1796155008,
       "source": "graduation_feed"
     },
     {
@@ -24704,6 +25984,14 @@
       "launch_date": "2026-11-14",
       "graduated": true,
       "graduated_at": 1795895248,
+      "source": "graduation_feed"
+    },
+    {
+      "coin_id": "29f426e79ef372f471780d77a7a9e27e22a2d2b6cba54790bf6705d07af48f40",
+      "developer_id": "07e93c446f9216e1",
+      "launch_date": "2026-11-14",
+      "graduated": true,
+      "graduated_at": 1796166377,
       "source": "graduation_feed"
     },
     {
