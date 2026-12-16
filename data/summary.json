@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T12:18:09.270914+00:00",
+  "updated_at": "2026-12-16T21:39:47.797724+00:00",
   "period_start": "2026-11-17",
   "period_end": "2026-12-16",
   "days_collected": 30,
   "note": "Daily counts only. Developer counts cannot be summed across days to get unique 30-day developers.",
-  "total_launches_collected": 1266462,
+  "total_launches_collected": 1285171,
   "daily": {
     "2026-11-17": {
       "tokens": 48008,
@@ -152,9 +152,9 @@
       "developers_with_previous_graduations": 1357
     },
     "2026-12-16": {
-      "tokens": 23457,
-      "unique_developers": 4610,
-      "developers_with_previous_graduations": 792
+      "tokens": 42166,
+      "unique_developers": 8273,
+      "developers_with_previous_graduations": 1203
     }
   }
 }
