@@ -1,62 +1,78 @@
 {
-  "updated_at": "2026-12-21T19:14:26.762955+00:00",
+  "updated_at": "2026-12-22T01:39:27.557022+00:00",
   "days_collected": 30,
-  "period_start": "2026-11-22",
-  "period_end": "2026-12-21",
+  "period_start": "2026-11-23",
+  "period_end": "2026-12-22",
   "ranking_method": "launch_count",
   "market_cap_ranking_available": false,
-  "total_developers": 197359,
+  "total_developers": 195180,
   "top_100": [
     {
       "rank": 1,
       "developer_id": "9aaea190ff8ca077",
-      "launches_30d": 13801,
-      "graduated_launches_observed": 217,
-      "previous_graduations_max": 207,
-      "active_days": 13
+      "launches_30d": 14278,
+      "graduated_launches_observed": 223,
+      "previous_graduations_max": 208,
+      "active_days": 14
     },
     {
       "rank": 2,
       "developer_id": "cc51559097e517ae",
-      "launches_30d": 11540,
+      "launches_30d": 11333,
       "graduated_launches_observed": 152,
-      "previous_graduations_max": 1110,
+      "previous_graduations_max": 1111,
       "active_days": 30
     },
     {
       "rank": 3,
       "developer_id": "f1139682e9d34066",
-      "launches_30d": 9585,
+      "launches_30d": 9562,
       "graduated_launches_observed": 0,
       "previous_graduations_max": 0,
-      "active_days": 22
+      "active_days": 21
     },
     {
       "rank": 4,
       "developer_id": "01e17d18b524c4b9",
-      "launches_30d": 7950,
-      "graduated_launches_observed": 65,
-      "previous_graduations_max": 56,
-      "active_days": 8
+      "launches_30d": 8446,
+      "graduated_launches_observed": 66,
+      "previous_graduations_max": 54,
+      "active_days": 9
     },
     {
       "rank": 5,
       "developer_id": "1cd132746e98f02b",
-      "launches_30d": 7347,
+      "launches_30d": 7801,
       "graduated_launches_observed": 85,
       "previous_graduations_max": 76,
-      "active_days": 8
+      "active_days": 9
     },
     {
       "rank": 6,
       "developer_id": "78da6ec2fcb7cc77",
-      "launches_30d": 6762,
-      "graduated_launches_observed": 82,
-      "previous_graduations_max": 74,
-      "active_days": 7
+      "launches_30d": 7163,
+      "graduated_launches_observed": 83,
+      "previous_graduations_max": 73,
+      "active_days": 8
     },
     {
       "rank": 7,
+      "developer_id": "3798f4d77ba9c2b4",
+      "launches_30d": 6168,
+      "graduated_launches_observed": 47,
+      "previous_graduations_max": 39,
+      "active_days": 9
+    },
+    {
+      "rank": 8,
+      "developer_id": "91c56ff2c67d2b11",
+      "launches_30d": 6027,
+      "graduated_launches_observed": 57,
+      "previous_graduations_max": 49,
+      "active_days": 8
+    },
+    {
+      "rank": 9,
       "developer_id": "08bbc079d866c232",
       "launches_30d": 5972,
       "graduated_launches_observed": 0,
@@ -64,47 +80,39 @@
       "active_days": 1
     },
     {
-      "rank": 8,
-      "developer_id": "3798f4d77ba9c2b4",
-      "launches_30d": 5762,
-      "graduated_launches_observed": 47,
-      "previous_graduations_max": 40,
-      "active_days": 8
-    },
-    {
-      "rank": 9,
-      "developer_id": "91c56ff2c67d2b11",
-      "launches_30d": 5561,
-      "graduated_launches_observed": 55,
-      "previous_graduations_max": 48,
-      "active_days": 7
-    },
-    {
       "rank": 10,
       "developer_id": "7326e756129de207",
-      "launches_30d": 5095,
-      "graduated_launches_observed": 40,
+      "launches_30d": 5085,
+      "graduated_launches_observed": 39,
       "previous_graduations_max": 78,
-      "active_days": 27
+      "active_days": 26
     },
     {
       "rank": 11,
       "developer_id": "b2bf121b5a316442",
-      "launches_30d": 4486,
-      "graduated_launches_observed": 79,
+      "launches_30d": 4230,
+      "graduated_launches_observed": 75,
       "previous_graduations_max": 736,
-      "active_days": 30
+      "active_days": 29
     },
     {
       "rank": 12,
       "developer_id": "5776337a9236c6a1",
-      "launches_30d": 3672,
+      "launches_30d": 3726,
       "graduated_launches_observed": 61,
-      "previous_graduations_max": 71,
+      "previous_graduations_max": 70,
       "active_days": 28
     },
     {
       "rank": 13,
+      "developer_id": "b094ab721008fc58",
+      "launches_30d": 3665,
+      "graduated_launches_observed": 13,
+      "previous_graduations_max": 51,
+      "active_days": 23
+    },
+    {
+      "rank": 14,
       "developer_id": "1625ce5a8250a0e7",
       "launches_30d": 3328,
       "graduated_launches_observed": 4,
@@ -112,35 +120,27 @@
       "active_days": 24
     },
     {
-      "rank": 14,
-      "developer_id": "b094ab721008fc58",
-      "launches_30d": 3318,
-      "graduated_launches_observed": 12,
-      "previous_graduations_max": 50,
-      "active_days": 22
-    },
-    {
       "rank": 15,
       "developer_id": "8e1e0dc070e31c36",
-      "launches_30d": 3181,
+      "launches_30d": 3120,
       "graduated_launches_observed": 42,
       "previous_graduations_max": 45,
-      "active_days": 30
+      "active_days": 29
     },
     {
       "rank": 16,
       "developer_id": "4ff8119a1246eed6",
-      "launches_30d": 3027,
+      "launches_30d": 3026,
       "graduated_launches_observed": 52,
       "previous_graduations_max": 55,
-      "active_days": 17
+      "active_days": 16
     },
     {
       "rank": 17,
       "developer_id": "befbdf66b81995ce",
       "launches_30d": 3026,
       "graduated_launches_observed": 49,
-      "previous_graduations_max": 70,
+      "previous_graduations_max": 69,
       "active_days": 24
     },
     {
@@ -153,38 +153,30 @@
     },
     {
       "rank": 19,
-      "developer_id": "9e8eeb22b5605313",
-      "launches_30d": 2881,
-      "graduated_launches_observed": 13,
-      "previous_graduations_max": 76,
-      "active_days": 19
+      "developer_id": "19d5f821b2b210b6",
+      "launches_30d": 2957,
+      "graduated_launches_observed": 2,
+      "previous_graduations_max": 3,
+      "active_days": 24
     },
     {
       "rank": 20,
-      "developer_id": "e7f15be1a89f6402",
-      "launches_30d": 2880,
-      "graduated_launches_observed": 26,
-      "previous_graduations_max": 110,
-      "active_days": 30
+      "developer_id": "9e8eeb22b5605313",
+      "launches_30d": 2817,
+      "graduated_launches_observed": 10,
+      "previous_graduations_max": 76,
+      "active_days": 18
     },
     {
       "rank": 21,
-      "developer_id": "19d5f821b2b210b6",
-      "launches_30d": 2869,
-      "graduated_launches_observed": 2,
-      "previous_graduations_max": 3,
-      "active_days": 23
-    },
-    {
-      "rank": 22,
       "developer_id": "8ae419b3c371e551",
-      "launches_30d": 2776,
-      "graduated_launches_observed": 54,
-      "previous_graduations_max": 46,
+      "launches_30d": 2795,
+      "graduated_launches_observed": 55,
+      "previous_graduations_max": 47,
       "active_days": 30
     },
     {
-      "rank": 23,
+      "rank": 22,
       "developer_id": "68e450448dd0df6f",
       "launches_30d": 2759,
       "graduated_launches_observed": 26,
@@ -192,15 +184,15 @@
       "active_days": 15
     },
     {
-      "rank": 24,
-      "developer_id": "29df65460300b6ad",
-      "launches_30d": 2752,
-      "graduated_launches_observed": 15,
-      "previous_graduations_max": 20,
+      "rank": 23,
+      "developer_id": "e7f15be1a89f6402",
+      "launches_30d": 2759,
+      "graduated_launches_observed": 25,
+      "previous_graduations_max": 110,
       "active_days": 29
     },
     {
-      "rank": 25,
+      "rank": 24,
       "developer_id": "86134c869f2c4c30",
       "launches_30d": 2625,
       "graduated_launches_observed": 11,
@@ -208,23 +200,39 @@
       "active_days": 13
     },
     {
-      "rank": 26,
-      "developer_id": "8c7138dd77cfa63d",
-      "launches_30d": 2519,
-      "graduated_launches_observed": 31,
-      "previous_graduations_max": 37,
+      "rank": 25,
+      "developer_id": "29df65460300b6ad",
+      "launches_30d": 2624,
+      "graduated_launches_observed": 15,
+      "previous_graduations_max": 20,
       "active_days": 28
     },
     {
+      "rank": 26,
+      "developer_id": "8c7138dd77cfa63d",
+      "launches_30d": 2567,
+      "graduated_launches_observed": 31,
+      "previous_graduations_max": 37,
+      "active_days": 29
+    },
+    {
       "rank": 27,
-      "developer_id": "4586efce041d0f24",
-      "launches_30d": 2518,
-      "graduated_launches_observed": 15,
-      "previous_graduations_max": 16,
-      "active_days": 11
+      "developer_id": "e2d6ccaedb404f32",
+      "launches_30d": 2549,
+      "graduated_launches_observed": 3,
+      "previous_graduations_max": 3,
+      "active_days": 27
     },
     {
       "rank": 28,
+      "developer_id": "4586efce041d0f24",
+      "launches_30d": 2524,
+      "graduated_launches_observed": 15,
+      "previous_graduations_max": 16,
+      "active_days": 12
+    },
+    {
+      "rank": 29,
       "developer_id": "8f17846a20b16cc1",
       "launches_30d": 2513,
       "graduated_launches_observed": 13,
@@ -232,7 +240,7 @@
       "active_days": 5
     },
     {
-      "rank": 29,
+      "rank": 30,
       "developer_id": "6ea6035cefc9f821",
       "launches_30d": 2500,
       "graduated_launches_observed": 0,
@@ -240,7 +248,7 @@
       "active_days": 3
     },
     {
-      "rank": 30,
+      "rank": 31,
       "developer_id": "a017a0caf20205de",
       "launches_30d": 2498,
       "graduated_launches_observed": 58,
@@ -248,31 +256,15 @@
       "active_days": 18
     },
     {
-      "rank": 31,
-      "developer_id": "8ec99bbef8962bec",
-      "launches_30d": 2467,
-      "graduated_launches_observed": 26,
-      "previous_graduations_max": 157,
-      "active_days": 28
-    },
-    {
       "rank": 32,
       "developer_id": "b1417e724dcbddda",
-      "launches_30d": 2454,
+      "launches_30d": 2473,
       "graduated_launches_observed": 0,
       "previous_graduations_max": 0,
       "active_days": 19
     },
     {
       "rank": 33,
-      "developer_id": "e2d6ccaedb404f32",
-      "launches_30d": 2436,
-      "graduated_launches_observed": 3,
-      "previous_graduations_max": 3,
-      "active_days": 27
-    },
-    {
-      "rank": 34,
       "developer_id": "c9b9fb179bf75e0a",
       "launches_30d": 2349,
       "graduated_launches_observed": 14,
@@ -280,36 +272,44 @@
       "active_days": 13
     },
     {
+      "rank": 34,
+      "developer_id": "8ec99bbef8962bec",
+      "launches_30d": 2332,
+      "graduated_launches_observed": 25,
+      "previous_graduations_max": 157,
+      "active_days": 27
+    },
+    {
       "rank": 35,
-      "developer_id": "2d7782c0d4945c38",
-      "launches_30d": 2303,
-      "graduated_launches_observed": 1,
-      "previous_graduations_max": 2,
-      "active_days": 12
+      "developer_id": "fd93af9917e358b7",
+      "launches_30d": 2265,
+      "graduated_launches_observed": 65,
+      "previous_graduations_max": 98,
+      "active_days": 24
     },
     {
       "rank": 36,
       "developer_id": "0eddd9d8af90b281",
-      "launches_30d": 2263,
-      "graduated_launches_observed": 73,
+      "launches_30d": 2176,
+      "graduated_launches_observed": 69,
       "previous_graduations_max": 270,
       "active_days": 30
     },
     {
       "rank": 37,
-      "developer_id": "9624508406fc7eae",
-      "launches_30d": 2217,
-      "graduated_launches_observed": 0,
-      "previous_graduations_max": 0,
-      "active_days": 22
+      "developer_id": "2d7782c0d4945c38",
+      "launches_30d": 2129,
+      "graduated_launches_observed": 1,
+      "previous_graduations_max": 2,
+      "active_days": 11
     },
     {
       "rank": 38,
-      "developer_id": "07e93c446f9216e1",
-      "launches_30d": 2177,
-      "graduated_launches_observed": 44,
-      "previous_graduations_max": 302,
-      "active_days": 29
+      "developer_id": "9624508406fc7eae",
+      "launches_30d": 2115,
+      "graduated_launches_observed": 0,
+      "previous_graduations_max": 0,
+      "active_days": 21
     },
     {
       "rank": 39,
@@ -329,46 +329,38 @@
     },
     {
       "rank": 41,
-      "developer_id": "fd93af9917e358b7",
-      "launches_30d": 2030,
-      "graduated_launches_observed": 61,
-      "previous_graduations_max": 94,
-      "active_days": 22
+      "developer_id": "07e93c446f9216e1",
+      "launches_30d": 2077,
+      "graduated_launches_observed": 42,
+      "previous_graduations_max": 302,
+      "active_days": 28
     },
     {
       "rank": 42,
+      "developer_id": "32b76ebdaf4ed5ab",
+      "launches_30d": 2017,
+      "graduated_launches_observed": 4,
+      "previous_graduations_max": 8,
+      "active_days": 30
+    },
+    {
+      "rank": 43,
       "developer_id": "2d2e52184c7bd2a5",
-      "launches_30d": 2028,
-      "graduated_launches_observed": 24,
+      "launches_30d": 1987,
+      "graduated_launches_observed": 23,
       "previous_graduations_max": 133,
       "active_days": 29
     },
     {
-      "rank": 43,
-      "developer_id": "e2452d0baefec4b6",
-      "launches_30d": 2025,
-      "graduated_launches_observed": 9,
-      "previous_graduations_max": 57,
-      "active_days": 24
-    },
-    {
       "rank": 44,
-      "developer_id": "b0f3a6e5f2921b92",
-      "launches_30d": 2012,
-      "graduated_launches_observed": 16,
-      "previous_graduations_max": 13,
+      "developer_id": "dab3c801cf732bc0",
+      "launches_30d": 1968,
+      "graduated_launches_observed": 9,
+      "previous_graduations_max": 11,
       "active_days": 21
     },
     {
       "rank": 45,
-      "developer_id": "32b76ebdaf4ed5ab",
-      "launches_30d": 1986,
-      "graduated_launches_observed": 4,
-      "previous_graduations_max": 8,
-      "active_days": 29
-    },
-    {
-      "rank": 46,
       "developer_id": "c318d20808c0bb06",
       "launches_30d": 1964,
       "graduated_launches_observed": 18,
@@ -376,63 +368,39 @@
       "active_days": 12
     },
     {
-      "rank": 47,
-      "developer_id": "d8e08bb904008ce6",
-      "launches_30d": 1933,
-      "graduated_launches_observed": 17,
-      "previous_graduations_max": 172,
-      "active_days": 29
-    },
-    {
-      "rank": 48,
-      "developer_id": "4c0b2024bb169d18",
-      "launches_30d": 1929,
-      "graduated_launches_observed": 2,
-      "previous_graduations_max": 7,
-      "active_days": 30
-    },
-    {
-      "rank": 49,
+      "rank": 46,
       "developer_id": "c13600d56f1b7353",
-      "launches_30d": 1920,
+      "launches_30d": 1919,
       "graduated_launches_observed": 21,
       "previous_graduations_max": 38,
-      "active_days": 25
-    },
-    {
-      "rank": 50,
-      "developer_id": "dab3c801cf732bc0",
-      "launches_30d": 1915,
-      "graduated_launches_observed": 9,
-      "previous_graduations_max": 11,
-      "active_days": 20
-    },
-    {
-      "rank": 51,
-      "developer_id": "32ca2cdccc923139",
-      "launches_30d": 1903,
-      "graduated_launches_observed": 14,
-      "previous_graduations_max": 25,
-      "active_days": 30
-    },
-    {
-      "rank": 52,
-      "developer_id": "2ac9f64456974590",
-      "launches_30d": 1900,
-      "graduated_launches_observed": 15,
-      "previous_graduations_max": 255,
       "active_days": 24
     },
     {
-      "rank": 53,
-      "developer_id": "9521705a27303df7",
-      "launches_30d": 1890,
-      "graduated_launches_observed": 0,
-      "previous_graduations_max": 1,
-      "active_days": 12
+      "rank": 47,
+      "developer_id": "b0f3a6e5f2921b92",
+      "launches_30d": 1910,
+      "graduated_launches_observed": 15,
+      "previous_graduations_max": 13,
+      "active_days": 20
     },
     {
-      "rank": 54,
+      "rank": 48,
+      "developer_id": "d8e08bb904008ce6",
+      "launches_30d": 1894,
+      "graduated_launches_observed": 17,
+      "previous_graduations_max": 173,
+      "active_days": 28
+    },
+    {
+      "rank": 49,
+      "developer_id": "32ca2cdccc923139",
+      "launches_30d": 1892,
+      "graduated_launches_observed": 15,
+      "previous_graduations_max": 26,
+      "active_days": 30
+    },
+    {
+      "rank": 50,
       "developer_id": "cbf84b7f6ff1be23",
       "launches_30d": 1886,
       "graduated_launches_observed": 20,
@@ -440,7 +408,23 @@
       "active_days": 20
     },
     {
-      "rank": 55,
+      "rank": 51,
+      "developer_id": "6adc57e15b90b309",
+      "launches_30d": 1883,
+      "graduated_launches_observed": 0,
+      "previous_graduations_max": 12,
+      "active_days": 21
+    },
+    {
+      "rank": 52,
+      "developer_id": "4c0b2024bb169d18",
+      "launches_30d": 1863,
+      "graduated_launches_observed": 2,
+      "previous_graduations_max": 7,
+      "active_days": 30
+    },
+    {
+      "rank": 53,
       "developer_id": "198306ec45e7479b",
       "launches_30d": 1862,
       "graduated_launches_observed": 0,
@@ -448,7 +432,7 @@
       "active_days": 4
     },
     {
-      "rank": 56,
+      "rank": 54,
       "developer_id": "c1d2e16a8873eb9b",
       "launches_30d": 1860,
       "graduated_launches_observed": 46,
@@ -456,47 +440,31 @@
       "active_days": 15
     },
     {
-      "rank": 57,
+      "rank": 55,
+      "developer_id": "e2452d0baefec4b6",
+      "launches_30d": 1860,
+      "graduated_launches_observed": 5,
+      "previous_graduations_max": 57,
+      "active_days": 23
+    },
+    {
+      "rank": 56,
       "developer_id": "1b08e4710c5ccac0",
       "launches_30d": 1859,
       "graduated_launches_observed": 8,
-      "previous_graduations_max": 9,
+      "previous_graduations_max": 8,
       "active_days": 5
     },
     {
+      "rank": 57,
+      "developer_id": "2ac9f64456974590",
+      "launches_30d": 1807,
+      "graduated_launches_observed": 15,
+      "previous_graduations_max": 255,
+      "active_days": 23
+    },
+    {
       "rank": 58,
-      "developer_id": "6adc57e15b90b309",
-      "launches_30d": 1815,
-      "graduated_launches_observed": 0,
-      "previous_graduations_max": 12,
-      "active_days": 21
-    },
-    {
-      "rank": 59,
-      "developer_id": "4e99f51793587251",
-      "launches_30d": 1794,
-      "graduated_launches_observed": 0,
-      "previous_graduations_max": 4,
-      "active_days": 26
-    },
-    {
-      "rank": 60,
-      "developer_id": "f9ae1aac0c0a82d6",
-      "launches_30d": 1791,
-      "graduated_launches_observed": 5,
-      "previous_graduations_max": 6,
-      "active_days": 8
-    },
-    {
-      "rank": 61,
-      "developer_id": "d9eca880f454d903",
-      "launches_30d": 1786,
-      "graduated_launches_observed": 7,
-      "previous_graduations_max": 96,
-      "active_days": 30
-    },
-    {
-      "rank": 62,
       "developer_id": "7ed3d1e77ef38c80",
       "launches_30d": 1778,
       "graduated_launches_observed": 7,
@@ -504,23 +472,23 @@
       "active_days": 10
     },
     {
-      "rank": 63,
-      "developer_id": "e03ed6199e9f8130",
-      "launches_30d": 1777,
-      "graduated_launches_observed": 3,
-      "previous_graduations_max": 12,
-      "active_days": 27
-    },
-    {
-      "rank": 64,
+      "rank": 59,
       "developer_id": "91a2d1e0db6dfe2f",
-      "launches_30d": 1770,
+      "launches_30d": 1773,
       "graduated_launches_observed": 12,
       "previous_graduations_max": 7,
-      "active_days": 13
+      "active_days": 14
     },
     {
-      "rank": 65,
+      "rank": 60,
+      "developer_id": "4e99f51793587251",
+      "launches_30d": 1729,
+      "graduated_launches_observed": 0,
+      "previous_graduations_max": 4,
+      "active_days": 25
+    },
+    {
+      "rank": 61,
       "developer_id": "68abe258aa4d9d00",
       "launches_30d": 1719,
       "graduated_launches_observed": 16,
@@ -528,15 +496,31 @@
       "active_days": 15
     },
     {
-      "rank": 66,
-      "developer_id": "723d27505fd2f00e",
-      "launches_30d": 1651,
+      "rank": 62,
+      "developer_id": "d9eca880f454d903",
+      "launches_30d": 1686,
       "graduated_launches_observed": 7,
-      "previous_graduations_max": 56,
-      "active_days": 28
+      "previous_graduations_max": 96,
+      "active_days": 30
     },
     {
-      "rank": 67,
+      "rank": 63,
+      "developer_id": "e03ed6199e9f8130",
+      "launches_30d": 1657,
+      "graduated_launches_observed": 2,
+      "previous_graduations_max": 12,
+      "active_days": 26
+    },
+    {
+      "rank": 64,
+      "developer_id": "f0d694dbf028e7b7",
+      "launches_30d": 1643,
+      "graduated_launches_observed": 2,
+      "previous_graduations_max": 2,
+      "active_days": 15
+    },
+    {
+      "rank": 65,
       "developer_id": "ea22fc7b941b3436",
       "launches_30d": 1614,
       "graduated_launches_observed": 21,
@@ -544,7 +528,7 @@
       "active_days": 18
     },
     {
-      "rank": 68,
+      "rank": 66,
       "developer_id": "4e17071de3121ba4",
       "launches_30d": 1609,
       "graduated_launches_observed": 0,
@@ -552,55 +536,47 @@
       "active_days": 6
     },
     {
-      "rank": 69,
+      "rank": 67,
+      "developer_id": "723d27505fd2f00e",
+      "launches_30d": 1602,
+      "graduated_launches_observed": 6,
+      "previous_graduations_max": 56,
+      "active_days": 27
+    },
+    {
+      "rank": 68,
       "developer_id": "e5f6df5fe69cfa5a",
-      "launches_30d": 1593,
+      "launches_30d": 1583,
       "graduated_launches_observed": 5,
       "previous_graduations_max": 10,
-      "active_days": 29
+      "active_days": 28
+    },
+    {
+      "rank": 69,
+      "developer_id": "bbfba47157e5bab0",
+      "launches_30d": 1575,
+      "graduated_launches_observed": 2,
+      "previous_graduations_max": 7,
+      "active_days": 27
     },
     {
       "rank": 70,
-      "developer_id": "237e6bc28f0eb27b",
-      "launches_30d": 1589,
-      "graduated_launches_observed": 10,
-      "previous_graduations_max": 13,
-      "active_days": 25
+      "developer_id": "a1de10256c8c203b",
+      "launches_30d": 1530,
+      "graduated_launches_observed": 1,
+      "previous_graduations_max": 1,
+      "active_days": 15
     },
     {
       "rank": 71,
-      "developer_id": "bbfba47157e5bab0",
-      "launches_30d": 1583,
-      "graduated_launches_observed": 2,
-      "previous_graduations_max": 7,
+      "developer_id": "72252557e27fe39b",
+      "launches_30d": 1520,
+      "graduated_launches_observed": 52,
+      "previous_graduations_max": 101,
       "active_days": 28
     },
     {
       "rank": 72,
-      "developer_id": "72252557e27fe39b",
-      "launches_30d": 1553,
-      "graduated_launches_observed": 53,
-      "previous_graduations_max": 101,
-      "active_days": 27
-    },
-    {
-      "rank": 73,
-      "developer_id": "a1de10256c8c203b",
-      "launches_30d": 1529,
-      "graduated_launches_observed": 1,
-      "previous_graduations_max": 1,
-      "active_days": 14
-    },
-    {
-      "rank": 74,
-      "developer_id": "45342299a556a402",
-      "launches_30d": 1527,
-      "graduated_launches_observed": 14,
-      "previous_graduations_max": 40,
-      "active_days": 26
-    },
-    {
-      "rank": 75,
       "developer_id": "da8d4f5d9ca1e44e",
       "launches_30d": 1511,
       "graduated_launches_observed": 11,
@@ -608,15 +584,23 @@
       "active_days": 10
     },
     {
-      "rank": 76,
-      "developer_id": "f0d694dbf028e7b7",
-      "launches_30d": 1493,
-      "graduated_launches_observed": 1,
-      "previous_graduations_max": 1,
-      "active_days": 13
+      "rank": 73,
+      "developer_id": "237e6bc28f0eb27b",
+      "launches_30d": 1491,
+      "graduated_launches_observed": 10,
+      "previous_graduations_max": 13,
+      "active_days": 24
     },
     {
-      "rank": 77,
+      "rank": 74,
+      "developer_id": "93f7eea9399091dc",
+      "launches_30d": 1483,
+      "graduated_launches_observed": 14,
+      "previous_graduations_max": 15,
+      "active_days": 16
+    },
+    {
+      "rank": 75,
       "developer_id": "55edf615ad822e72",
       "launches_30d": 1482,
       "graduated_launches_observed": 6,
@@ -624,7 +608,15 @@
       "active_days": 9
     },
     {
-      "rank": 78,
+      "rank": 76,
+      "developer_id": "60d023c2073efe0f",
+      "launches_30d": 1475,
+      "graduated_launches_observed": 12,
+      "previous_graduations_max": 46,
+      "active_days": 14
+    },
+    {
+      "rank": 77,
       "developer_id": "c55cee9acbb9f8d3",
       "launches_30d": 1469,
       "graduated_launches_observed": 1,
@@ -632,23 +624,23 @@
       "active_days": 11
     },
     {
-      "rank": 79,
-      "developer_id": "93f7eea9399091dc",
-      "launches_30d": 1461,
+      "rank": 78,
+      "developer_id": "45342299a556a402",
+      "launches_30d": 1467,
       "graduated_launches_observed": 14,
-      "previous_graduations_max": 15,
-      "active_days": 15
+      "previous_graduations_max": 40,
+      "active_days": 26
+    },
+    {
+      "rank": 79,
+      "developer_id": "f9ae1aac0c0a82d6",
+      "launches_30d": 1443,
+      "graduated_launches_observed": 5,
+      "previous_graduations_max": 6,
+      "active_days": 7
     },
     {
       "rank": 80,
-      "developer_id": "6182192fc1e0b20d",
-      "launches_30d": 1433,
-      "graduated_launches_observed": 5,
-      "previous_graduations_max": 43,
-      "active_days": 30
-    },
-    {
-      "rank": 81,
       "developer_id": "b76c83d03769ffdd",
       "launches_30d": 1431,
       "graduated_launches_observed": 1,
@@ -656,15 +648,7 @@
       "active_days": 29
     },
     {
-      "rank": 82,
-      "developer_id": "60d023c2073efe0f",
-      "launches_30d": 1428,
-      "graduated_launches_observed": 12,
-      "previous_graduations_max": 46,
-      "active_days": 13
-    },
-    {
-      "rank": 83,
+      "rank": 81,
       "developer_id": "5f014c23457434ce",
       "launches_30d": 1423,
       "graduated_launches_observed": 56,
@@ -672,12 +656,28 @@
       "active_days": 20
     },
     {
-      "rank": 84,
+      "rank": 82,
+      "developer_id": "9521705a27303df7",
+      "launches_30d": 1403,
+      "graduated_launches_observed": 0,
+      "previous_graduations_max": 1,
+      "active_days": 11
+    },
+    {
+      "rank": 83,
       "developer_id": "373930b5eeaabddb",
       "launches_30d": 1397,
       "graduated_launches_observed": 22,
       "previous_graduations_max": 26,
       "active_days": 24
+    },
+    {
+      "rank": 84,
+      "developer_id": "6182192fc1e0b20d",
+      "launches_30d": 1394,
+      "graduated_launches_observed": 5,
+      "previous_graduations_max": 43,
+      "active_days": 29
     },
     {
       "rank": 85,
@@ -690,21 +690,13 @@
     {
       "rank": 86,
       "developer_id": "4dfb9a3040fa51ed",
-      "launches_30d": 1381,
+      "launches_30d": 1364,
       "graduated_launches_observed": 19,
       "previous_graduations_max": 20,
-      "active_days": 28
+      "active_days": 27
     },
     {
       "rank": 87,
-      "developer_id": "7eef2401ee215414",
-      "launches_30d": 1362,
-      "graduated_launches_observed": 9,
-      "previous_graduations_max": 99,
-      "active_days": 26
-    },
-    {
-      "rank": 88,
       "developer_id": "7d1132b7a7f1c0fd",
       "launches_30d": 1355,
       "graduated_launches_observed": 2,
@@ -712,7 +704,7 @@
       "active_days": 7
     },
     {
-      "rank": 89,
+      "rank": 88,
       "developer_id": "252eaa3b4830b844",
       "launches_30d": 1352,
       "graduated_launches_observed": 0,
@@ -720,12 +712,20 @@
       "active_days": 3
     },
     {
-      "rank": 90,
+      "rank": 89,
       "developer_id": "75943023d09447af",
       "launches_30d": 1347,
       "graduated_launches_observed": 14,
       "previous_graduations_max": 15,
       "active_days": 15
+    },
+    {
+      "rank": 90,
+      "developer_id": "17c7dbe6f175f551",
+      "launches_30d": 1343,
+      "graduated_launches_observed": 16,
+      "previous_graduations_max": 17,
+      "active_days": 20
     },
     {
       "rank": 91,
@@ -737,38 +737,30 @@
     },
     {
       "rank": 92,
-      "developer_id": "17c7dbe6f175f551",
-      "launches_30d": 1338,
-      "graduated_launches_observed": 16,
-      "previous_graduations_max": 17,
-      "active_days": 19
+      "developer_id": "7eef2401ee215414",
+      "launches_30d": 1312,
+      "graduated_launches_observed": 9,
+      "previous_graduations_max": 99,
+      "active_days": 25
     },
     {
       "rank": 93,
-      "developer_id": "2a5257bef52a6f06",
-      "launches_30d": 1293,
-      "graduated_launches_observed": 1,
-      "previous_graduations_max": 2,
-      "active_days": 8
-    },
-    {
-      "rank": 94,
       "developer_id": "30894c4b6c9bb2cf",
-      "launches_30d": 1292,
+      "launches_30d": 1295,
       "graduated_launches_observed": 7,
       "previous_graduations_max": 36,
       "active_days": 30
     },
     {
-      "rank": 95,
-      "developer_id": "c4bce8e7e100d258",
-      "launches_30d": 1289,
-      "graduated_launches_observed": 9,
-      "previous_graduations_max": 12,
-      "active_days": 30
+      "rank": 94,
+      "developer_id": "2a5257bef52a6f06",
+      "launches_30d": 1292,
+      "graduated_launches_observed": 1,
+      "previous_graduations_max": 2,
+      "active_days": 7
     },
     {
-      "rank": 96,
+      "rank": 95,
       "developer_id": "fed60011aef5d8be",
       "launches_30d": 1284,
       "graduated_launches_observed": 5,
@@ -776,36 +768,44 @@
       "active_days": 6
     },
     {
-      "rank": 97,
-      "developer_id": "941ccc0f71efcb74",
-      "launches_30d": 1278,
-      "graduated_launches_observed": 8,
-      "previous_graduations_max": 14,
-      "active_days": 14
-    },
-    {
-      "rank": 98,
-      "developer_id": "eb1e6456b7521609",
-      "launches_30d": 1274,
-      "graduated_launches_observed": 12,
-      "previous_graduations_max": 130,
+      "rank": 96,
+      "developer_id": "c4bce8e7e100d258",
+      "launches_30d": 1282,
+      "graduated_launches_observed": 9,
+      "previous_graduations_max": 12,
       "active_days": 30
     },
     {
-      "rank": 99,
+      "rank": 97,
       "developer_id": "fbcf60971e46f166",
-      "launches_30d": 1260,
+      "launches_30d": 1259,
       "graduated_launches_observed": 29,
       "previous_graduations_max": 31,
-      "active_days": 14
+      "active_days": 13
     },
     {
-      "rank": 100,
+      "rank": 98,
       "developer_id": "7bf7f883eb2709d3",
       "launches_30d": 1250,
       "graduated_launches_observed": 1,
       "previous_graduations_max": 1,
       "active_days": 5
+    },
+    {
+      "rank": 99,
+      "developer_id": "7905f019c170b71b",
+      "launches_30d": 1247,
+      "graduated_launches_observed": 23,
+      "previous_graduations_max": 138,
+      "active_days": 26
+    },
+    {
+      "rank": 100,
+      "developer_id": "c1ef9abfb1317ed1",
+      "launches_30d": 1244,
+      "graduated_launches_observed": 5,
+      "previous_graduations_max": 11,
+      "active_days": 26
     }
   ]
 }
