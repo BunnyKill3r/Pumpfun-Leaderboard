@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-21T22:30:55.318448+00:00",
-  "period_start": "2026-11-22",
-  "period_end": "2026-12-21",
+  "updated_at": "2026-12-22T03:50:50.082738+00:00",
+  "period_start": "2026-11-23",
+  "period_end": "2026-12-22",
   "days_collected": 30,
   "note": "Daily counts only. Developer counts cannot be summed across days to get unique 30-day developers.",
-  "total_launches_collected": 1339993,
+  "total_launches_collected": 1318101,
   "daily": {
-    "2026-11-22": {
-      "tokens": 35555,
-      "unique_developers": 7023,
-      "developers_with_previous_graduations": 1190
-    },
     "2026-11-23": {
       "tokens": 42881,
       "unique_developers": 9396,
@@ -152,9 +147,14 @@
       "developers_with_previous_graduations": 1226
     },
     "2026-12-21": {
-      "tokens": 44000,
-      "unique_developers": 7553,
-      "developers_with_previous_graduations": 1172
+      "tokens": 49476,
+      "unique_developers": 8380,
+      "developers_with_previous_graduations": 1256
+    },
+    "2026-12-22": {
+      "tokens": 8187,
+      "unique_developers": 2341,
+      "developers_with_previous_graduations": 338
     }
   }
 }
